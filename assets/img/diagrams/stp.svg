@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="t">
+  <title id="t">Протокол Spanning Tree блокирует резервную связь, чтобы устранить петлю коммутации</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .sw{fill:#059669;stroke:#065f46;stroke-width:2}
+    .line{stroke:#059669;stroke-width:4;fill:none}
+    .blocked{stroke:#dc2626;stroke-width:4;fill:none;stroke-dasharray:9 7}
+  </style>
+  <rect width="900" height="520" fill="#ffffff"/>
+
+  <text class="lbl" x="30" y="36">Петля коммутации</text>
+  <text class="muted small" x="30" y="58">три коммутатора соединены в замкнутый контур</text>
+
+  <g transform="translate(0,10)">
+    <path class="line" d="M450 150L230 330M450 150l220 180M230 330h440"/>
+    <path class="blocked" d="M230 330l220-180" opacity=".9"/>
+    <g class="sw">
+      <rect x="395" y="112" width="110" height="64" rx="10"/>
+      <rect x="175" y="300" width="110" height="64" rx="10"/>
+      <rect x="615" y="300" width="110" height="64" rx="10"/>
+    </g>
+    <g font-size="12" fill="#ffffff" font-weight="700">
+      <text x="421" y="140">SW 1</text><text x="434" y="158" font-size="10" font-weight="400">root bridge</text>
+      <text x="201" y="328">SW 2</text><text x="641" y="328">SW 3</text>
+    </g>
+    <circle cx="450" cy="150" r="8" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+    <g stroke="#dc2626" stroke-width="4">
+      <path d="M330 240l22 18M352 240l-22 18"/>
+    </g>
+    <text x="350" y="222" font-size="12" fill="#b91c1c" font-weight="700">резервная связь заблокирована</text>
+    <text x="300" y="392" font-size="12" fill="#047857">рабочая связь</text>
+    <text x="600" y="392" font-size="12" fill="#047857">рабочая связь</text>
+  </g>
+
+  <rect x="30" y="430" width="840" height="66" rx="12" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="48" y="456" font-size="13" fill="#166534" font-weight="600">STP строит дерево без петель: одна из связей переводится в резерв и включается только при отказе основной.</text>
+  <text x="48" y="478" font-size="12" fill="#166534">Без STP кадры зацикливаются, таблица MAC «плывёт», а широковещательные кадры вызывают шторм.</text>
+</svg>

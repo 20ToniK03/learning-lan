@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="t">
+  <title id="t">Формат кадра Ethernet и размеры его полей</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .f{font-size:12px;font-weight:700;fill:#ffffff}
+    .byte{font-size:11px;fill:#475569}
+  </style>
+  <rect width="960" height="430" fill="#ffffff"/>
+  <text class="lbl" x="30" y="34">Кадр Ethernet (IEEE 802.3)</text>
+  <text class="muted small" x="30" y="56">минимальный кадр - 64 байта, максимальный - 1518 байт (без тега VLAN)</text>
+
+  <g>
+    <rect x="30" y="120" width="62" height="86" rx="4" fill="#64748b"/>
+    <rect x="96" y="120" width="26" height="86" rx="4" fill="#475569"/>
+    <rect x="126" y="120" width="96" height="86" rx="4" fill="#2563eb"/>
+    <rect x="226" y="120" width="96" height="86" rx="4" fill="#1d4ed8"/>
+    <rect x="326" y="120" width="52" height="86" rx="4" fill="#7c3aed"/>
+    <rect x="382" y="120" width="360" height="86" rx="4" fill="#059669"/>
+    <rect x="746" y="120" width="64" height="86" rx="4" fill="#d97706"/>
+  </g>
+  <g text-anchor="middle">
+    <text class="f" x="61" y="158">Преам-</text><text class="f" x="61" y="174">була</text>
+    <text class="f" x="109" y="158">SFD</text>
+    <text class="f" x="174" y="158">MAC</text><text class="f" x="174" y="174">получателя</text>
+    <text class="f" x="274" y="158">MAC</text><text class="f" x="274" y="174">отправителя</text>
+    <text class="f" x="352" y="158">Тип /</text><text class="f" x="352" y="174">длина</text>
+    <text class="f" x="562" y="158">Данные (payload)</text>
+    <text class="f" x="778" y="158">FCS</text><text class="f" x="778" y="174">CRC-32</text>
+  </g>
+  <g class="byte" text-anchor="middle">
+    <text x="61" y="228">7 байт</text><text x="109" y="228">1</text><text x="174" y="228">6 байт</text><text x="274" y="228">6 байт</text><text x="352" y="228">2 байта</text><text x="562" y="228">46-1500 байт</text><text x="778" y="228">4 байта</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4">
+    <path d="M30 248v24M30 260h780M780 248v24"/>
+  </g>
+  <text x="350" y="282" font-size="12" fill="#475569">поле данных + служебные поля = от 64 до 1518 байт</text>
+
+  <rect x="382" y="96" width="100" height="20" rx="4" fill="#ede9fe" stroke="#a78bfa"/>
+  <text x="390" y="110" font-size="10" fill="#6d28d9">802.1Q VLAN +4 байта</text>
+  <path d="M432 116v4" stroke="#a78bfa" stroke-width="2"/>
+
+  <rect x="30" y="310" width="900" height="100" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-size="12" fill="#475569">
+    <text x="48" y="336">• Преамбула и SFD синхронизируют приёмник и источник; в длину кадра обычно не включаются.</text>
+    <text x="48" y="360">• MAC получателя: первый бит показывает индивидуальный или групповой адрес; широковещательный - FF:FF:FF:FF:FF:FF.</text>
+    <text x="48" y="384">• Если данных меньше 46 байт, добавляется поле заполнения (padding), чтобы кадр был не короче 64 байт.</text>
+    <text x="48" y="404">• FCS считается по CRC-32 и позволяет обнаружить искажения, но не исправляет их.</text>
+  </g>
+</svg>

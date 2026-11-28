@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Режимы работы беспроводной сети: Ad-hoc, инфраструктура, повторитель и мост</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .box{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1.5}
+    .dev{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+    .ap{fill:#7c3aed;stroke:#5b21b6;stroke-width:2}
+    .link{stroke:#94a3b8;stroke-width:2;fill:none}
+    .wave{stroke:#a78bfa;stroke-width:2;fill:none}
+  </style>
+  <rect width="960" height="540" fill="#ffffff"/>
+
+  <g>
+    <rect class="box" x="20" y="20" width="295" height="300" rx="16"/>
+    <text class="lbl" x="38" y="48">Ad-hoc</text>
+    <text class="muted small" x="38" y="68">без центрального устройства</text>
+    <g class="link" stroke-dasharray="5 5">
+      <path d="M90 150L190 110M90 150l100 70M190 110l100 60M190 110l10 110M100 220l100-50M100 220l100 60M200 170l90 60"/>
+    </g>
+    <g class="dev">
+      <rect x="66" y="130" width="48" height="30" rx="4"/><rect x="170" y="90" width="48" height="30" rx="4"/>
+      <rect x="170" y="200" width="48" height="30" rx="4"/><rect x="80" y="230" width="48" height="30" rx="4"/>
+    </g>
+    <g font-size="11" fill="#1e3a8a"><text x="80" y="150">PC 1</text><text x="184" y="110">PC 2</text><text x="184" y="220">PC 3</text><text x="94" y="250">PC 4</text></g>
+    <text class="muted small" x="38" y="292">до 5 станций, полносвязная топология</text>
+  </g>
+
+  <g>
+    <rect class="box" x="332" y="20" width="295" height="300" rx="16"/>
+    <text class="lbl" x="350" y="48">Инфраструктура</text>
+    <text class="muted small" x="350" y="68">звезда с точкой доступа</text>
+    <rect class="ap" x="447" y="120" width="60" height="34" rx="6"/>
+    <text x="458" y="142" font-size="11" fill="#fff" font-weight="700">AP</text>
+    <g class="wave">
+      <path d="M430 116c-14 12-14 30 0 42"/><path d="M524 116c14 12 14 30 0 42"/>
+    </g>
+    <g class="link">
+      <path d="M477 154L390 200M477 154l87 46M477 154l-110 72M477 154l110 72"/>
+    </g>
+    <g class="dev">
+      <rect x="366" y="200" width="48" height="30" rx="4"/><rect x="540" y="200" width="48" height="30" rx="4"/>
+      <rect x="342" y="240" width="48" height="30" rx="4"/><rect x="560" y="240" width="48" height="30" rx="4"/>
+    </g>
+    <text class="muted small" x="350" y="292">полоса делится между всеми клиентами</text>
+  </g>
+
+  <g>
+    <rect class="box" x="644" y="20" width="296" height="300" rx="16"/>
+    <text class="lbl" x="662" y="48">Повторитель / мост</text>
+    <text class="muted small" x="662" y="68">расширение зоны покрытия</text>
+    <rect class="ap" x="690" y="150" width="52" height="30" rx="6"/><text x="699" y="170" font-size="11" fill="#fff" font-weight="700">AP 1</text>
+    <rect class="ap" x="840" y="150" width="52" height="30" rx="6"/><text x="849" y="170" font-size="11" fill="#fff" font-weight="700">AP 2</text>
+    <path class="wave" d="M742 165h98" stroke-dasharray="6 5"/>
+    <path d="M790 145l14 40M804 145l-14 40" stroke="#f59e0b" stroke-width="3"/>
+    <text x="762" y="138" font-size="11" fill="#92400e">радиомост</text>
+    <g class="dev">
+      <rect x="672" y="230" width="44" height="28" rx="4"/><rect x="732" y="230" width="44" height="28" rx="4"/>
+      <rect x="852" y="230" width="44" height="28" rx="4"/>
+    </g>
+    <g class="link"><path d="M714 180v50M754 180v50M866 180v50"/></g>
+    <text class="muted small" x="662" y="292">сдвоенный режим: AP + мост</text>
+  </g>
+
+  <rect x="20" y="344" width="920" height="170" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="374" font-size="15" font-weight="700">Три режима работы точки доступа</text>
+  <g font-size="13" fill="#475569">
+    <text x="40" y="404">1. Точка доступа - клиенты подключаются к беспроводной сети в радиусе действия.</text>
+    <text x="40" y="432">2. Повторитель (repeater) - принимает слабый сигнал, усиливает и передаёт дальше на той же частоте.</text>
+    <text x="40" y="460">3. Мост (bridge) - соединяет удалённые объекты, например две проводные сети через радиоканал.</text>
+    <text x="40" y="490" fill="#94a3b8">Радиус: 25-35 м в помещении, 200-600 м на открытом пространстве, до 40-80 км с направленными антеннами.</text>
+  </g>
+</svg>

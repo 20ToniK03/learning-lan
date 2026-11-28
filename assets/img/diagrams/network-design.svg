@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="t">
+  <title id="t">Оптимальная иерархическая структура сети предприятия: ядро, распределение, доступ</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .core{fill:#7c3aed;stroke:#5b21b6;stroke-width:2}
+    .dist{fill:#2563eb;stroke:#1e40af;stroke-width:2}
+    .acc{fill:#059669;stroke:#065f46;stroke-width:2}
+    .dev{fill:#dbeafe;stroke:#2563eb;stroke-width:1.5}
+    .link{stroke:#94a3b8;stroke-width:2;fill:none}
+    .fast{stroke:#7c3aed;stroke-width:3;fill:none}
+  </style>
+  <rect width="960" height="620" fill="#ffffff"/>
+  <defs>
+    <marker id="g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0l8 4.5L0 9z" fill="#7c3aed"/></marker>
+  </defs>
+
+  <path d="M390 26c20-14 54-14 72 2 18-10 44-4 52 10 26-2 44 10 44 26 0 18-18 28-44 28H390c-26 0-44-10-44-28 0-16 18-28 44-30z" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="424" y="68" font-size="13" fill="#5b21b6" font-weight="600">Интернет / WAN</text>
+
+  <rect class="core" x="300" y="120" width="90" height="46" rx="8"/><text x="320" y="148" font-size="12" fill="#fff" font-weight="700">Router 1</text>
+  <rect class="core" x="570" y="120" width="90" height="46" rx="8"/><text x="590" y="148" font-size="12" fill="#fff" font-weight="700">Router 2</text>
+  <path class="link" d="M390 145h180"/>
+  <path class="link" d="M345 120V92M615 120V92"/>
+  <text x="412" y="112" font-size="10" fill="#64748b">резерв</text>
+
+  <rect class="dist" x="210" y="230" width="120" height="46" rx="8"/><text x="230" y="258" font-size="12" fill="#fff" font-weight="700">L3 Switch 1</text>
+  <rect class="dist" x="630" y="230" width="120" height="46" rx="8"/><text x="650" y="258" font-size="12" fill="#fff" font-weight="700">L3 Switch 2</text>
+  <path class="fast" d="M345 166L270 230M615 166l75 64M390 145l180 85M570 145l-180 85"/>
+  <text x="400" y="210" font-size="10" fill="#6d28d9">10 Гбит/с</text>
+
+  <g class="acc">
+    <rect x="90" y="350" width="100" height="42" rx="7"/><rect x="300" y="350" width="100" height="42" rx="7"/><rect x="560" y="350" width="100" height="42" rx="7"/><rect x="770" y="350" width="100" height="42" rx="7"/>
+  </g>
+  <g font-size="11" fill="#fff" font-weight="600">
+    <text x="106" y="375">SW доступа</text><text x="316" y="375">SW доступа</text><text x="576" y="375">SW доступа</text><text x="786" y="375">SW доступа</text>
+  </g>
+  <g class="link">
+    <path d="M270 276L140 350M270 276l80 74M750 276L610 350M750 276l70 74"/>
+  </g>
+  <text x="150" y="326" font-size="10" fill="#64748b">1 Гбит/с</text>
+
+  <g class="dev">
+    <rect x="100" y="450" width="34" height="24" rx="3"/><rect x="150" y="450" width="34" height="24" rx="3"/>
+    <rect x="310" y="450" width="34" height="24" rx="3"/><rect x="360" y="450" width="34" height="24" rx="3"/>
+    <rect x="570" y="450" width="34" height="24" rx="3"/><rect x="620" y="450" width="34" height="24" rx="3"/>
+    <rect x="780" y="450" width="34" height="24" rx="3"/><rect x="830" y="450" width="34" height="24" rx="3"/>
+  </g>
+  <g class="link">
+    <path d="M140 392v58M327 392v58M610 392v58M820 392v58"/>
+    <path d="M117 450v-34h46v34M333 450v-34h46v34M593 450v-34h46v34M803 450v-34h46v34"/>
+  </g>
+  <g font-size="10" fill="#1e3a8a"><text x="104" y="492">PC</text><text x="314" y="492">PC</text><text x="574" y="492">AP</text><text x="784" y="492">AP</text></g>
+
+  <rect x="790" y="120" width="140" height="120" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="806" y="144" font-size="11" font-weight="700">Серверная ферма</text>
+  <g font-size="10" fill="#475569"><text x="806" y="166">файловый сервер</text><text x="806" y="186">БД</text><text x="806" y="206">почта / web</text><text x="806" y="226">резервное копирование</text></g>
+  <path class="fast" d="M660 240c60 0 80-60 130-60" marker-end="url(#g)"/>
+
+  <rect x="30" y="520" width="900" height="82" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="48" y="546" font-size="13" font-weight="700">Принципы построения</text>
+  <g font-size="12" fill="#475569">
+    <text x="48" y="570">• Ядро - высокая скорость и резервные связи; распределение - маршрутизация между подсетями; доступ - подключение рабочих мест.</text>
+    <text x="48" y="592">• Магистраль между коммутаторами делают быстрее, чем порты доступа; серверы подключают к ядру или распределению.</text>
+  </g>
+</svg>

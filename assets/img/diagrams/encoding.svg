@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t">
+  <title id="t">Методы кодирования: манчестерский код, 4B/5B и 64B/66B</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:11px}.lbl{font-size:15px;font-weight:700}
+    .box{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1.5}
+    .wave{stroke:#2563eb;stroke-width:3;fill:none}
+    .grid{stroke:#e2e8f0;stroke-width:1;stroke-dasharray:3 3}
+  </style>
+  <rect width="960" height="560" fill="#ffffff"/>
+
+  <g>
+    <rect class="box" x="20" y="20" width="440" height="250" rx="14"/>
+    <text class="lbl" x="38" y="48">Манчестерский код</text>
+    <text class="muted small" x="38" y="68">Ethernet 10 Мбит/с и Token Ring</text>
+    <text class="muted small" x="38" y="96">1 = переход низкий → высокий, 0 = высокий → низкий</text>
+    <g class="grid"><path d="M60 110h360M60 150h360M60 190h360"/></g>
+    <g font-size="12" text-anchor="middle" fill="#1e3a8a">
+      <text x="95" y="106">1</text><text x="165" y="106">0</text><text x="235" y="106">1</text><text x="305" y="106">1</text><text x="375" y="106">0</text>
+    </g>
+    <path class="wave" d="M60 150H95V110H130V110H165V150H200V150H235V110H270V150H305V110H340V110H375V150H410"/>
+    <g font-size="10" fill="#64748b" text-anchor="middle">
+      <text x="95" y="214">бит 1</text><text x="165" y="214">бит 0</text><text x="235" y="214">бит 1</text><text x="305" y="214">бит 1</text><text x="375" y="214">бит 0</text>
+    </g>
+    <text class="muted small" x="38" y="244">Самосинхронизирующийся код: в каждом бите есть переход.</text>
+  </g>
+
+  <g>
+    <rect class="box" x="480" y="20" width="460" height="250" rx="14"/>
+    <text class="lbl" x="498" y="48">4B/5B</text>
+    <text class="muted small" x="498" y="68">Fast Ethernet, 100 Мбит/с</text>
+    <text class="muted small" x="498" y="96">4 бита → 5 бит; не более трёх нулей подряд</text>
+    <rect x="498" y="112" width="200" height="28" rx="5" fill="#ede9fe"/>
+    <text x="512" y="131" font-size="12" fill="#5b21b6" font-weight="600">Исходные 4 бита</text>
+    <text x="660" y="131" font-size="12" fill="#5b21b6" font-weight="600">Код 5 бит</text>
+    <g font-size="12" fill="#475569">
+      <text x="512" y="160">0000</text><text x="670" y="160">11110</text>
+      <text x="512" y="184">0001</text><text x="670" y="184">01001</text>
+      <text x="512" y="208">0010</text><text x="670" y="208">10100</text>
+      <text x="512" y="232">0011</text><text x="670" y="232">10101</text>
+      <text x="512" y="256">0100</text><text x="670" y="256">01010</text>
+    </g>
+    <text class="muted small" x="720" y="160">избыточность 25%</text>
+    <text class="muted small" x="720" y="180">улучшает синхронизацию</text>
+    <text class="muted small" x="720" y="200">и обнаружение ошибок</text>
+  </g>
+
+  <g>
+    <rect class="box" x="20" y="290" width="920" height="250" rx="14"/>
+    <text class="lbl" x="38" y="318">64B/66B</text>
+    <text class="muted small" x="38" y="338">10 Gigabit Ethernet и выше; накладные расходы около 3%</text>
+    <rect x="38" y="360" width="70" height="54" rx="6" fill="#f59e0b"/>
+    <text x="52" y="386" font-size="12" fill="#fff" font-weight="700">Sync</text>
+    <text x="52" y="402" font-size="10" fill="#fff">2 бита</text>
+    <rect x="112" y="360" width="700" height="54" rx="6" fill="#2563eb"/>
+    <text x="390" y="386" font-size="12" fill="#fff" font-weight="700">Блок данных - 64 бита</text>
+    <text x="390" y="402" font-size="10" fill="#fff">заголовок + полезная нагрузка</text>
+    <text x="826" y="392" font-size="12" fill="#1e3a8a" font-weight="600">66 бит всего</text>
+    <text class="muted small" x="38" y="442">Два бита синхронизации указывают тип блока: только данные или данные + управление.</text>
+    <text class="muted small" x="38" y="464">По сравнению с 8B/10B (25% накладных расходов) 64B/66B резко повышает полезную пропускную способность.</text>
+    <text class="muted small" x="38" y="486">Физическое кодирование: NRZI (инверсия при передаче 1), MLT-3 (три уровня сигнала).</text>
+    <text class="muted small" x="38" y="508">Манчестерский код используется в старых технологиях, 4B/5B - в Fast Ethernet, 64B/66B - в 10G и новее.</text>
+  </g>
+</svg>

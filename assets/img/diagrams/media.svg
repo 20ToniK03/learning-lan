@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t">
+  <title id="t">Физические среды передачи данных</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .box{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1.5}
+  </style>
+  <rect width="960" height="560" fill="#ffffff"/>
+
+  <g>
+    <rect class="box" x="20" y="20" width="220" height="250" rx="16"/>
+    <text class="lbl" x="38" y="48">Витая пара</text>
+    <text class="muted small" x="38" y="68">UTP · STP · FTP</text>
+    <g transform="translate(70,90)">
+      <circle cx="55" cy="55" r="52" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+      <g fill="none" stroke-width="4">
+        <path d="M30 35c15-12 30 12 45 0" stroke="#2563eb"/><path d="M30 48c15-12 30 12 45 0" stroke="#60a5fa"/>
+        <path d="M30 70c15-12 30 12 45 0" stroke="#059669"/><path d="M30 83c15-12 30 12 45 0" stroke="#34d399"/>
+      </g>
+      <circle cx="35" cy="35" r="4" fill="#2563eb"/><circle cx="75" cy="35" r="4" fill="#2563eb"/>
+      <circle cx="35" cy="48" r="4" fill="#60a5fa"/><circle cx="75" cy="48" r="4" fill="#60a5fa"/>
+      <circle cx="35" cy="70" r="4" fill="#059669"/><circle cx="75" cy="70" r="4" fill="#059669"/>
+      <circle cx="35" cy="83" r="4" fill="#34d399"/><circle cx="75" cy="83" r="4" fill="#34d399"/>
+    </g>
+    <text class="muted small" x="38" y="225">2 или 4 пары · до 100 Гбит/с</text>
+    <text class="muted small" x="38" y="245">до нескольких сотен метров</text>
+  </g>
+
+  <g>
+    <rect class="box" x="255" y="20" width="220" height="250" rx="16"/>
+    <text class="lbl" x="273" y="48">Коаксиальный</text>
+    <text class="muted small" x="273" y="68">центральный проводник + экран</text>
+    <g transform="translate(290,95)">
+      <circle cx="70" cy="55" r="52" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <circle cx="70" cy="55" r="38" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+      <circle cx="70" cy="55" r="24" fill="#f8fafc" stroke="#d97706" stroke-width="2"/>
+      <circle cx="70" cy="55" r="8" fill="#b45309"/>
+      <path d="M70 3v14M70 93v14M18 55h14M108 55h14" stroke="#d97706" stroke-width="2"/>
+    </g>
+    <text class="muted small" x="273" y="225">до 50 Мбит/с · до нескольких км</text>
+    <text class="muted small" x="273" y="245">в ЛВС почти не применяется</text>
+  </g>
+
+  <g>
+    <rect class="box" x="490" y="20" width="220" height="250" rx="16"/>
+    <text class="lbl" x="508" y="48">Оптоволокно</text>
+    <text class="muted small" x="508" y="68">SMF · MMF</text>
+    <g transform="translate(515,100)">
+      <rect x="0" y="30" width="160" height="50" rx="25" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+      <rect x="0" y="43" width="160" height="24" rx="12" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+      <rect x="0" y="51" width="160" height="8" rx="4" fill="#f59e0b"/>
+      <path d="M8 55c25-18 40 18 65 0s40 18 65 0" fill="none" stroke="#dc2626" stroke-width="2"/>
+      <text x="54" y="22" font-size="10" fill="#0369a1">оболочка</text>
+      <text x="58" y="94" font-size="10" fill="#0369a1">сердцевина</text>
+    </g>
+    <text class="muted small" x="508" y="225">до 100+ Гбит/с · до 200 км</text>
+    <text class="muted small" x="508" y="245">помехозащищённость, сложный монтаж</text>
+  </g>
+
+  <g>
+    <rect class="box" x="725" y="20" width="215" height="250" rx="16"/>
+    <text class="lbl" x="743" y="48">Радиоволны</text>
+    <text class="muted small" x="743" y="68">Wi-Fi · Bluetooth · 3G/4G/5G</text>
+    <g transform="translate(760,100)">
+      <rect x="52" y="62" width="34" height="26" rx="5" fill="#7c3aed"/>
+      <path d="M69 62V42" stroke="#7c3aed" stroke-width="3"/>
+      <circle cx="69" cy="40" r="5" fill="#7c3aed"/>
+      <g fill="none" stroke="#a78bfa" stroke-width="2.5">
+        <path d="M50 30c-12 12-12 30 0 42"/><path d="M88 30c12 12 12 30 0 42"/>
+        <path d="M38 20c-20 20-20 52 0 62"/><path d="M100 20c20 20 20 52 0 62"/>
+      </g>
+      <rect x="0" y="112" width="32" height="20" rx="3" fill="#dbeafe" stroke="#2563eb"/>
+      <rect x="106" y="112" width="32" height="20" rx="3" fill="#dbeafe" stroke="#2563eb"/>
+      <path d="M32 122h20M74 122h32" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <text class="muted small" x="743" y="225">до 19-25 Гбит/с (перспектива 46)</text>
+    <text class="muted small" x="743" y="245">радиус: 25-35 м в помещении</text>
+  </g>
+
+  <g>
+    <rect x="20" y="292" width="920" height="248" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="40" y="324" font-size="15" font-weight="700">Что важно помнить на экзамене</text>
+    <g font-size="13" fill="#475569">
+      <text x="40" y="356">• Витая пара - самая дешёвая и распространённая среда; категория кабеля определяет максимальную скорость.</text>
+      <text x="40" y="384">• Оптоволокно передаёт свет, а не электричество: нет электромагнитных помех и перехвата по наводкам, но дорог монтаж.</text>
+      <text x="40" y="412">• Коаксиал - историческая среда Ethernet (10BASE-5/2); сегодня используется в основном в сетях кабельного ТВ.</text>
+      <text x="40" y="440">• Беспроводная среда - общая: пропускная способность точки доступа делится между всеми подключёнными станциями.</text>
+      <text x="40" y="468">• Для соединения оптики с витой парой применяют медиаконвертеры или коммутаторы с комбинированными портами.</text>
+    </g>
+    <text x="40" y="512" font-size="12" fill="#94a3b8">Схема: сечения кабелей и принцип беспроводного доступа</text>
+  </g>
+</svg>

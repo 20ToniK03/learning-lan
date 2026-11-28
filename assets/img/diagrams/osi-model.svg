@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="t">
+  <title id="t">Семь уровней эталонной модели OSI, их функции и устройства</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:13px}.lbl{font-size:16px;font-weight:700}
+    .row{fill:#ffffff;stroke:#e2e8f0;stroke-width:1.5}
+    .num{font-size:22px;font-weight:800}
+    .dev{font-size:14px;font-weight:600}
+    .arrow{stroke:#94a3b8;stroke-width:2;fill:none}
+  </style>
+  <rect width="1000" height="650" fill="#ffffff"/>
+  <text class="lbl" x="30" y="28">Уровень и его задача</text>
+  <text class="lbl" x="650" y="28">Что реализует уровень</text>
+
+  <g>
+    <rect class="row" x="30" y="44" width="560" height="72" rx="12"/>
+    <rect x="30" y="44" width="8" height="72" rx="4" fill="#1d4ed8"/>
+    <text class="num" x="55" y="88" fill="#1d4ed8">7</text>
+    <text x="90" y="74" font-size="16" font-weight="700">Прикладной</text>
+    <text class="muted small" x="90" y="97">Доступ к сетевым ресурсам, почта, HTTP, FTP, SMTP. Единица данных - сообщение</text>
+    <path class="arrow" d="M600 80h30"/>
+    <rect x="650" y="52" width="310" height="56" rx="12" fill="#dbeafe" stroke="#93c5fd"/>
+    <text class="dev" x="670" y="78" fill="#1e3a8a">Шлюзы (Gateway)</text>
+    <text class="muted small" x="670" y="98">трансляция протоколов всех 7 уровней</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="124" width="560" height="72" rx="12"/>
+    <rect x="30" y="124" width="8" height="72" rx="4" fill="#2563eb"/>
+    <text class="num" x="55" y="168" fill="#2563eb">6</text>
+    <text x="90" y="154" font-size="16" font-weight="700">Представительный</text>
+    <text class="muted small" x="90" y="177">Единый формат данных, шифрование, сжатие, кодировки символов</text>
+    <path class="arrow" d="M600 160h30"/>
+    <rect x="650" y="132" width="310" height="56" rx="12" fill="#e0e7ff" stroke="#a5b4fc"/>
+    <text class="dev" x="670" y="158" fill="#3730a3">Сетевая операционная система</text>
+    <text class="muted small" x="670" y="178">преобразование форматов при передаче и приёме</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="204" width="560" height="72" rx="12"/>
+    <rect x="30" y="204" width="8" height="72" rx="4" fill="#4f46e5"/>
+    <text class="num" x="55" y="248" fill="#4f46e5">5</text>
+    <text x="90" y="234" font-size="16" font-weight="700">Сеансовый</text>
+    <text class="muted small" x="90" y="257">Установка, ведение и завершение сеанса; синхронизация, диалоговый режим</text>
+    <path class="arrow" d="M600 240h30"/>
+    <rect x="650" y="212" width="310" height="56" rx="12" fill="#ede9fe" stroke="#c4b5fd"/>
+    <text class="dev" x="670" y="238" fill="#5b21b6">Сетевая операционная система</text>
+    <text class="muted small" x="670" y="258">создание → передача → разрыв соединения</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="284" width="560" height="72" rx="12"/>
+    <rect x="30" y="284" width="8" height="72" rx="4" fill="#7c3aed"/>
+    <text class="num" x="55" y="328" fill="#7c3aed">4</text>
+    <text x="90" y="314" font-size="16" font-weight="700">Транспортный</text>
+    <text class="muted small" x="90" y="337">Деление на пакеты, исправление ошибок, TCP/UDP, 5 классов сервиса</text>
+    <path class="arrow" d="M600 320h30"/>
+    <rect x="650" y="292" width="310" height="56" rx="12" fill="#f3e8ff" stroke="#d8b4fe"/>
+    <text class="dev" x="670" y="318" fill="#6b21a8">Сетевая операционная система</text>
+    <text class="muted small" x="670" y="338">надёжность или минимальная задержка</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="364" width="560" height="72" rx="12"/>
+    <rect x="30" y="364" width="8" height="72" rx="4" fill="#c026d3"/>
+    <text class="num" x="55" y="408" fill="#c026d3">3</text>
+    <text x="90" y="394" font-size="16" font-weight="700">Сетевой</text>
+    <text class="muted small" x="90" y="417">Маршрутизация, IP-адреса, TTL, связь сетей с разными топологиями</text>
+    <path class="arrow" d="M600 400h30"/>
+    <rect x="650" y="372" width="310" height="56" rx="12" fill="#fae8ff" stroke="#f0abfc"/>
+    <text class="dev" x="670" y="398" fill="#86198f">Маршрутизаторы (Router)</text>
+    <text class="muted small" x="670" y="418">выбор оптимального маршрута, защита сетей</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="444" width="560" height="72" rx="12"/>
+    <rect x="30" y="444" width="8" height="72" rx="4" fill="#059669"/>
+    <text class="num" x="55" y="488" fill="#059669">2</text>
+    <text x="90" y="474" font-size="16" font-weight="700">Канальный</text>
+    <text class="muted small" x="90" y="497">Кадры, MAC-адреса, доступ к среде (MAC), контроль ошибок (LLC)</text>
+    <path class="arrow" d="M600 480h30"/>
+    <rect x="650" y="452" width="310" height="56" rx="12" fill="#d1fae5" stroke="#6ee7b7"/>
+    <text class="dev" x="670" y="478" fill="#065f46">Коммутаторы, NIC, точки доступа</text>
+    <text class="muted small" x="670" y="498">коммутация по MAC-адресам</text>
+  </g>
+
+  <g>
+    <rect class="row" x="30" y="524" width="560" height="72" rx="12"/>
+    <rect x="30" y="524" width="8" height="72" rx="4" fill="#d97706"/>
+    <text class="num" x="55" y="568" fill="#d97706">1</text>
+    <text x="90" y="554" font-size="16" font-weight="700">Физический</text>
+    <text class="muted small" x="90" y="577">Электрические, световые и радиосигналы; кабели, разъёмы, кодирование</text>
+    <path class="arrow" d="M600 560h30"/>
+    <rect x="650" y="532" width="310" height="56" rx="12" fill="#fef3c7" stroke="#fcd34d"/>
+    <text class="dev" x="670" y="558" fill="#92400e">Повторители, концентраторы</text>
+    <text class="muted small" x="670" y="578">передача сигнала по среде</text>
+  </g>
+
+  <rect x="30" y="612" width="930" height="28" rx="8" fill="#f1f5f9"/>
+  <text x="46" y="631" font-size="13" fill="#475569">Граница ЛВС проходит между канальным и сетевым уровнями: всё, что ниже, - технологии локальной сети.</text>
+</svg>

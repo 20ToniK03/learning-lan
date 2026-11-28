@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t">
+  <title id="t">Классы сетей: LAN, WAN, DAN, MAN и CAN</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:13px}.lbl{font-size:15px;font-weight:600}
+    .card{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1.5}
+    .blue{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+    .violet{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}
+    .green{fill:#d1fae5;stroke:#059669;stroke-width:2}
+    .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}
+    .line{stroke:#94a3b8;stroke-width:2;fill:none}
+    .dash{stroke:#94a3b8;stroke-width:2;fill:none;stroke-dasharray:5 5}
+  </style>
+  <rect width="900" height="560" fill="#ffffff"/>
+  <g>
+    <rect class="card" x="20" y="20" width="420" height="250" rx="18"/>
+    <text class="lbl" x="42" y="52">LAN - локальная сеть</text>
+    <text class="muted small" x="42" y="74">помещение · здание · несколько зданий, до 10-15 км</text>
+    <rect x="55" y="100" width="130" height="95" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text class="muted small" x="66" y="120">Офис</text>
+    <g fill="#2563eb">
+      <rect x="70" y="138" width="26" height="18" rx="3"/><rect x="105" y="138" width="26" height="18" rx="3"/><rect x="140" y="138" width="26" height="18" rx="3"/>
+    </g>
+    <g stroke="#2563eb" stroke-width="2"><path d="M83 156v14h40v-14M118 156v14"/></g>
+    <rect x="90" y="170" width="56" height="12" rx="3" fill="#1d4ed8"/>
+    <text class="muted small" x="210" y="130">Коммутатор</text>
+    <rect class="blue" x="210" y="142" width="80" height="34" rx="7"/>
+    <text x="232" y="164" font-size="13" fill="#1e3a8a">switch</text>
+    <path class="line" d="M185 176h25M290 159h45"/>
+    <rect class="blue" x="335" y="142" width="80" height="34" rx="7"/>
+    <text x="350" y="164" font-size="13" fill="#1e3a8a">сервер</text>
+    <text x="42" y="230" font-size="14" fill="#1e40af">100 Мбит/с - 100 Гбит/с</text>
+    <text class="muted small" x="42" y="252">одна организация · единые программные принципы</text>
+  </g>
+  <g>
+    <rect class="card" x="460" y="20" width="420" height="250" rx="18"/>
+    <text class="lbl" x="482" y="52">WAN - глобальная сеть</text>
+    <text class="muted small" x="482" y="74">область · регион · страна · континент · весь мир</text>
+    <path d="M500 170c0-28 24-48 58-48 12-24 44-34 70-20 16-14 44-10 56 6 30-4 54 12 56 34 26 4 40 20 38 38-2 18-20 30-44 30H536c-22 0-36-16-36-40z" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="575" y="172" font-size="15" fill="#5b21b6" font-weight="600">WAN</text>
+    <g fill="#7c3aed"><circle cx="510" cy="128" r="6"/><circle cx="700" cy="118" r="6"/><circle cx="760" cy="180" r="6"/></g>
+    <text class="muted small" x="492" y="230">от десятков Кбит/с до Тбит/с</text>
+    <text class="muted small" x="492" y="252">объединяет разнородные сети и пользователей</text>
+  </g>
+  <g>
+    <rect class="card" x="20" y="290" width="420" height="250" rx="18"/>
+    <text class="lbl" x="42" y="322">DAN / РВС - распределённая ВС</text>
+    <text class="muted small" x="42" y="344">ЛВС организации + удалённые филиалы</text>
+    <rect x="55" y="372" width="95" height="62" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text class="muted small" x="68" y="392">Головной офис</text>
+    <rect x="310" y="372" width="95" height="62" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text class="muted small" x="326" y="392">Филиал</text>
+    <path class="line" d="M150 403h40"/>
+    <path d="M190 388c8-12 26-14 36-4 10-6 24-2 28 8 12 0 20 8 20 18s-8 18-20 18h-64c-12 0-20-8-20-18s8-18 20-18z" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+    <text x="207" y="417" font-size="12" fill="#5b21b6">WAN</text>
+    <path class="line" d="M270 403h40"/>
+    <text class="muted small" x="42" y="480">10-100 км между площадками</text>
+    <text class="muted small" x="42" y="502">филиалы связаны через глобальную сеть</text>
+  </g>
+  <g>
+    <rect class="card" x="460" y="290" width="420" height="250" rx="18"/>
+    <text class="lbl" x="482" y="322">MAN / CAN - городская и корпоративная</text>
+    <text class="muted small" x="482" y="344">MAN - в пределах города; CAN - сеть корпорации</text>
+    <g fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5">
+      <rect x="500" y="400" width="34" height="58" rx="3"/><rect x="544" y="378" width="42" height="80" rx="3"/><rect x="596" y="412" width="30" height="46" rx="3"/>
+      <rect x="636" y="390" width="46" height="68" rx="3"/><rect x="692" y="418" width="32" height="40" rx="3"/><rect x="734" y="382" width="38" height="76" rx="3"/>
+    </g>
+    <g fill="#fbbf24"><rect x="510" y="414" width="6" height="6"/><rect x="522" y="414" width="6" height="6"/><rect x="556" y="394" width="6" height="6"/><rect x="570" y="394" width="6" height="6"/><rect x="646" y="404" width="6" height="6"/><rect x="662" y="404" width="6" height="6"/><rect x="744" y="396" width="6" height="6"/></g>
+    <ellipse cx="640" cy="382" rx="120" ry="18" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="600" y="368" font-size="12" fill="#92400e">городская магистраль</text>
+    <text class="muted small" x="482" y="480">MAN - город · CAN - корпорация</text>
+    <text class="muted small" x="482" y="502">объединяет ЛВС подразделений в единую сеть</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Концентратор создаёт один домен коллизий, коммутатор - отдельные домены на каждом порту</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:17px;font-weight:700}
+    .pc{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+    .hub{fill:#f59e0b;stroke:#b45309;stroke-width:2}
+    .sw{fill:#059669;stroke:#065f46;stroke-width:2}
+    .red{stroke:#dc2626;stroke-width:2;fill:none}
+    .green{stroke:#059669;stroke-width:3;fill:none}
+    .gray{stroke:#cbd5e1;stroke-width:2;fill:none}
+  </style>
+  <rect width="960" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="r" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l7 4L0 8z" fill="#dc2626"/></marker>
+    <marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l7 4L0 8z" fill="#059669"/></marker>
+  </defs>
+
+  <g>
+    <text class="lbl" x="30" y="38">Концентратор (Hub) - физический уровень</text>
+    <text class="muted small" x="30" y="60">кадр повторяется на все порты; одна общая среда</text>
+    <rect x="30" y="76" width="420" height="360" rx="16" fill="#fffbeb" stroke="#fcd34d"/>
+    <rect class="hub" x="195" y="220" width="90" height="54" rx="9"/>
+    <text x="217" y="245" font-size="13" fill="#fff" font-weight="700">HUB</text>
+    <text x="220" y="263" font-size="11" fill="#fff">8 портов</text>
+    <g class="pc">
+      <rect x="60" y="110" width="52" height="34" rx="4"/><rect x="368" y="110" width="52" height="34" rx="4"/>
+      <rect x="60" y="360" width="52" height="34" rx="4"/><rect x="368" y="360" width="52" height="34" rx="4"/>
+    </g>
+    <g class="red">
+      <path d="M240 220L112 144" marker-end="url(#r)"/><path d="M240 220l128-76" marker-end="url(#r)"/>
+      <path d="M240 274L112 360" marker-end="url(#r)"/><path d="M240 274l128 86" marker-end="url(#r)"/>
+      <path d="M240 220h-40" marker-end="url(#r)"/><path d="M240 274h-40" marker-end="url(#r)"/>
+    </g>
+    <text x="150" y="150" font-size="11" fill="#b91c1c">A → все</text>
+    <text x="150" y="395" font-size="11" fill="#b91c1c">все слышат</text>
+    <rect x="150" y="292" width="180" height="26" rx="6" fill="#fee2e2"/>
+    <text x="166" y="310" font-size="12" fill="#991b1b">один домен коллизий</text>
+    <text class="muted small" x="30" y="462">Одновременно передавать может только одна станция.</text>
+    <text class="muted small" x="30" y="480">Чем больше узлов - тем больше коллизий и ниже производительность.</text>
+  </g>
+
+  <g>
+    <text class="lbl" x="500" y="38">Коммутатор (Switch) - канальный уровень</text>
+    <text class="muted small" x="500" y="60">кадр идёт только в нужный порт; у каждого порта свой домен</text>
+    <rect x="500" y="76" width="430" height="360" rx="16" fill="#ecfdf5" stroke="#6ee7b7"/>
+    <rect class="sw" x="665" y="220" width="100" height="54" rx="9"/>
+    <text x="690" y="245" font-size="13" fill="#fff" font-weight="700">SWITCH</text>
+    <text x="695" y="263" font-size="11" fill="#fff">8 портов</text>
+    <g class="pc">
+      <rect x="530" y="110" width="52" height="34" rx="4"/><rect x="848" y="110" width="52" height="34" rx="4"/>
+      <rect x="530" y="360" width="52" height="34" rx="4"/><rect x="848" y="360" width="52" height="34" rx="4"/>
+    </g>
+    <g class="gray">
+      <path d="M715 220L582 144"/><path d="M715 220l133-76"/><path d="M715 274L582 360"/><path d="M715 274l133 86"/>
+    </g>
+    <path class="green" d="M582 127C640 150 660 180 665 220" marker-end="url(#g)"/>
+    <path class="green" d="M765 220c20 40 40 70 83 106" marker-end="url(#g)"/>
+    <text x="610" y="160" font-size="11" fill="#047857">A → C</text>
+    <text x="790" y="300" font-size="11" fill="#047857">только порт C</text>
+    <rect x="545" y="292" width="200" height="26" rx="6" fill="#d1fae5"/>
+    <text x="560" y="310" font-size="12" fill="#065f46">4 независимых домена коллизий</text>
+    <text class="muted small" x="500" y="462">Коммутатор запоминает MAC-адреса и строит таблицу коммутации.</text>
+    <text class="muted small" x="500" y="480">Полнодуплексный режим полностью убирает коллизии.</text>
+  </g>
+</svg>

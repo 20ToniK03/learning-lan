@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t">
+  <title id="t">Режимы связи: симплекс, полудуплекс, дуплекс и двойной дуплекс</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .node{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}
+    .a{stroke:#2563eb;stroke-width:3;fill:none}
+    .b{stroke:#059669;stroke-width:3;fill:none}
+    .dash{stroke-dasharray:7 6}
+  </style>
+  <rect width="900" height="620" fill="#ffffff"/>
+  <defs>
+    <marker id="ab" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0l9 5L0 10z" fill="#2563eb"/></marker>
+    <marker id="ag" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0l9 5L0 10z" fill="#059669"/></marker>
+  </defs>
+
+  <g>
+    <text class="lbl" x="30" y="42">Симплекс</text>
+    <text class="muted small" x="30" y="62">передача только в одну сторону</text>
+    <rect class="node" x="30" y="86" width="110" height="50" rx="10"/><text x="66" y="117">A</text>
+    <rect class="node" x="360" y="86" width="110" height="50" rx="10"/><text x="396" y="117">B</text>
+    <path class="a" d="M150 111h190" marker-end="url(#ab)"/>
+    <text class="muted small" x="540" y="108">пример: телевидение,</text>
+    <text class="muted small" x="540" y="126">клавиатура → компьютер</text>
+  </g>
+
+  <g>
+    <text class="lbl" x="30" y="182">Полудуплекс</text>
+    <text class="muted small" x="30" y="202">приём и передача по очереди</text>
+    <rect class="node" x="30" y="226" width="110" height="50" rx="10"/><text x="66" y="257">A</text>
+    <rect class="node" x="360" y="226" width="110" height="50" rx="10"/><text x="396" y="257">B</text>
+    <path class="a" d="M150 243h190" marker-end="url(#ab)"/>
+    <path class="b dash" d="M360 260h-190" marker-end="url(#ag)"/>
+    <text class="muted small" x="540" y="244">пример: рация,</text>
+    <text class="muted small" x="540" y="262">концентратор Ethernet</text>
+  </g>
+
+  <g>
+    <text class="lbl" x="30" y="322">Полный дуплекс</text>
+    <text class="muted small" x="30" y="342">приём и передача одновременно</text>
+    <rect class="node" x="30" y="366" width="110" height="50" rx="10"/><text x="66" y="397">A</text>
+    <rect class="node" x="360" y="366" width="110" height="50" rx="10"/><text x="396" y="397">B</text>
+    <path class="a" d="M150 383h190" marker-end="url(#ab)"/>
+    <path class="b" d="M360 400h-190" marker-end="url(#ag)"/>
+    <text class="muted small" x="540" y="384">пример: телефон,</text>
+    <text class="muted small" x="540" y="402">коммутатор + витая пара</text>
+  </g>
+
+  <g>
+    <text class="lbl" x="30" y="462">Двойной дуплекс</text>
+    <text class="muted small" x="30" y="482">две пары передают, две принимают - одновременно</text>
+    <rect class="node" x="30" y="506" width="110" height="50" rx="10"/><text x="66" y="537">A</text>
+    <rect class="node" x="360" y="506" width="110" height="50" rx="10"/><text x="396" y="537">B</text>
+    <path class="a" d="M150 518h190" marker-end="url(#ab)"/>
+    <path class="b" d="M360 531h-190" marker-end="url(#ag)"/>
+    <path class="a" d="M150 542h190" marker-end="url(#ab)" opacity=".55"/>
+    <path class="b" d="M360 555h-190" marker-end="url(#ag)" opacity=".55"/>
+    <text class="muted small" x="540" y="524">пример: 1000BASE-T,</text>
+    <text class="muted small" x="540" y="542">задействованы все 4 пары кабеля</text>
+    <text class="muted small" x="540" y="560">каждая пара работает в обе стороны</text>
+  </g>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="t">
+  <title id="t">Базовые топологии локальных сетей</title>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif;fill:#0f172a}
+    .muted{fill:#64748b}.small{font-size:12px}.lbl{font-size:16px;font-weight:700}
+    .box{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1.5}
+    .node{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+    .ctr{fill:#1d4ed8;stroke:#1e3a8a;stroke-width:2}
+    .line{stroke:#64748b;stroke-width:2;fill:none}
+    .ring{stroke:#2563eb;stroke-width:2.5;fill:none}
+    .txt{font-size:11px;fill:#1e3a8a}
+  </style>
+  <rect width="960" height="720" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l7 4L0 8z" fill="#2563eb"/></marker>
+  </defs>
+
+  <g>
+    <rect class="box" x="20" y="20" width="290" height="210" rx="16"/>
+    <text class="lbl" x="38" y="48">Звезда</text>
+    <text class="muted small" x="38" y="68">центральное устройство</text>
+    <circle class="ctr" cx="165" cy="145" r="22"/>
+    <text x="153" y="150" font-size="11" fill="#fff" font-weight="700">ЦУ</text>
+    <g class="node">
+      <circle cx="165" cy="92" r="12"/><circle cx="225" cy="112" r="12"/><circle cx="240" cy="165" r="12"/>
+      <circle cx="205" cy="205" r="12"/><circle cx="125" cy="205" r="12"/><circle cx="90" cy="165" r="12"/><circle cx="105" cy="112" r="12"/>
+    </g>
+    <g class="line">
+      <path d="M165 123v-19"/><path d="M183 132l30-14"/><path d="M187 150l38 8"/><path d="M180 163l15 30"/>
+      <path d="M150 163l-15 30"/><path d="M143 150l-38 8"/><path d="M147 132l-30-14"/>
+    </g>
+    <text class="muted small" x="38" y="218">коммутатор / точка доступа / сервер</text>
+  </g>
+
+  <g>
+    <rect class="box" x="335" y="20" width="290" height="210" rx="16"/>
+    <text class="lbl" x="353" y="48">Кольцо</text>
+    <text class="muted small" x="353" y="68">данные идут в одном направлении</text>
+    <circle cx="480" cy="145" r="55" class="ring"/>
+    <g class="node">
+      <circle cx="480" cy="90" r="11"/><circle cx="527" cy="118" r="11"/><circle cx="527" cy="172" r="11"/>
+      <circle cx="480" cy="200" r="11"/><circle cx="433" cy="172" r="11"/><circle cx="433" cy="118" r="11"/>
+    </g>
+    <g fill="#2563eb">
+      <circle cx="480" cy="76" r="3"/><circle cx="540" cy="112" r="3"/><circle cx="540" cy="178" r="3"/>
+      <circle cx="480" cy="214" r="3"/><circle cx="420" cy="178" r="3"/><circle cx="420" cy="112" r="3"/>
+    </g>
+    <text class="muted small" x="353" y="218">маркерный доступ, ретрансляция</text>
+  </g>
+
+  <g>
+    <rect class="box" x="650" y="20" width="290" height="210" rx="16"/>
+    <text class="lbl" x="668" y="48">Двойное кольцо</text>
+    <text class="muted small" x="668" y="68">резервное направление</text>
+    <circle cx="795" cy="145" r="62" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="795" cy="145" r="40" fill="none" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <g class="node">
+      <circle cx="795" cy="83" r="10"/><circle cx="849" cy="114" r="10"/><circle cx="849" cy="176" r="10"/>
+      <circle cx="795" cy="207" r="10"/><circle cx="741" cy="176" r="10"/><circle cx="741" cy="114" r="10"/>
+    </g>
+    <text class="muted small" x="668" y="218">отказ одного кольца не останавливает сеть</text>
+  </g>
+
+  <g>
+    <rect class="box" x="20" y="250" width="290" height="210" rx="16"/>
+    <text class="lbl" x="38" y="278">Полносвязная</text>
+    <text class="muted small" x="38" y="298">«каждый с каждым»</text>
+    <g class="line" stroke="#94a3b8">
+      <path d="M165 330L80 380M165 330l85 50M80 380l85 50M165 430l85-50M165 330v100M80 380l170 0M85 380l160 50M250 380l-165 50"/>
+    </g>
+    <g class="node">
+      <circle cx="165" cy="330" r="13"/><circle cx="80" cy="380" r="13"/><circle cx="250" cy="380" r="13"/>
+      <circle cx="85" cy="430" r="13"/><circle cx="165" cy="430" r="13"/><circle cx="245" cy="430" r="13"/>
+    </g>
+    <text class="muted small" x="38" y="448">до 5 беспроводных станций (Ad-hoc)</text>
+  </g>
+
+  <g>
+    <rect class="box" x="335" y="250" width="290" height="210" rx="16"/>
+    <text class="lbl" x="353" y="278">Дерево</text>
+    <text class="muted small" x="353" y="298">иерархия сегментов</text>
+    <rect class="ctr" x="455" y="318" width="50" height="24" rx="5"/>
+    <text x="466" y="335" font-size="10" fill="#fff" font-weight="700">SW</text>
+    <g class="line">
+      <path d="M480 342v18M480 360H410v18M480 360h70v18"/>
+      <path d="M410 378v16M410 394h-28v14M410 394h28v14"/>
+      <path d="M550 378v16M550 394h-28v14M550 394h28v14"/>
+    </g>
+    <g class="node">
+      <rect x="398" y="352" width="24" height="16" rx="3"/><rect x="538" y="352" width="24" height="16" rx="3"/>
+      <rect x="370" y="408" width="22" height="14" rx="3"/><rect x="424" y="408" width="22" height="14" rx="3"/>
+      <rect x="510" y="408" width="22" height="14" rx="3"/><rect x="564" y="408" width="22" height="14" rx="3"/>
+    </g>
+    <text class="muted small" x="353" y="448">объединение или разбиение большой сети</text>
+  </g>
+
+  <g>
+    <rect class="box" x="650" y="250" width="290" height="210" rx="16"/>
+    <text class="lbl" x="668" y="278">Общая шина</text>
+    <text class="muted small" x="668" y="298">историческая топология Ethernet</text>
+    <path d="M690 380h210" stroke="#d97706" stroke-width="7" stroke-linecap="round"/>
+    <g class="line">
+      <path d="M720 380v-28M770 380v-28M820 380v-28M870 380v-28"/>
+    </g>
+    <g class="node">
+      <rect x="708" y="338" width="24" height="16" rx="3"/><rect x="758" y="338" width="24" height="16" rx="3"/>
+      <rect x="808" y="338" width="24" height="16" rx="3"/><rect x="858" y="338" width="24" height="16" rx="3"/>
+    </g>
+    <text class="muted small" x="690" y="410">коаксиальный кабель, терминаторы</text>
+    <text class="muted small" x="668" y="448">коллизии - общая среда</text>
+  </g>
+
+  <rect x="20" y="490" width="920" height="200" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="522" font-size="15" font-weight="700">Как выбрать топологию</text>
+  <g font-size="13" fill="#475569">
+    <text x="40" y="552">• Звезда - сегодня стандарт для проводных ЛВС: легко искать неисправность, но выход из строя центра останавливает сегмент.</text>
+    <text x="40" y="580">• Кольцо - предсказуемый доступ и простота контроля ошибок; применялось в Token Ring, FDDI.</text>
+    <text x="40" y="608">• Полносвязная - максимальная отказоустойчивость, но число связей растёт как n(n−1)/2; на практике - до 5 узлов.</text>
+    <text x="40" y="636">• Дерево - масштабирование сети предприятия; требует продуманной адресации и защиты от петель.</text>
+    <text x="40" y="664">• Общая шина - дешёвая и простая, но одна коллизионная среда и низкая производительность при росте сети.</text>
+  </g>
+</svg>
