@@ -29,7 +29,7 @@
     <path class="line" d="M185 176h25M290 159h45"/>
     <rect class="blue" x="335" y="142" width="80" height="34" rx="7"/>
     <text x="350" y="164" font-size="13" fill="#1e3a8a">сервер</text>
-    <text x="42" y="230" font-size="14" fill="#1e40af">100 Мбит/с - 100 Гбит/с</text>
+    <text x="42" y="230" font-size="14" fill="#1e40af">10 Мбит/с - 100 Гбит/с</text>
     <text class="muted small" x="42" y="252">одна организация · единые программные принципы</text>
   </g>
   <g>
