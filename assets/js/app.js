@@ -156,6 +156,8 @@
         nav.classList.toggle('studied', st === 'studied');
         nav.classList.toggle('review', st === 'review');
         nav.classList.toggle('note', !!notes[id]);
+        const statusIcon = $('.nav-check', nav);
+        if (statusIcon) setStatusIcon(statusIcon, st === 'review' ? 'review' : 'check');
       }
     });
 
@@ -211,12 +213,26 @@
     return svg;
   }
 
+  // Один значок статуса: галочка (изучено) или повторение (повторить) — на одном месте
+  function setStatusIcon(icon, type) {
+    icon.setAttribute('stroke-linejoin', 'round');
+    while (icon.firstChild) icon.removeChild(icon.firstChild);
+    const paths = type === 'review'
+      ? ['M17 1l4 4-4 4', 'M3 11V9a4 4 0 0 1 4-4h14', 'M7 23l-4-4 4-4', 'M21 13v2a4 4 0 0 1-4 4H3']
+      : ['M20 6 9 17l-5-5'];
+    paths.forEach(d => {
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      p.setAttribute('d', d);
+      icon.appendChild(p);
+    });
+    icon.classList.toggle('is-review', type === 'review');
+  }
+
   navLinks.forEach(a => {
     const icons = document.createElement('span');
     icons.className = 'nav-icons';
     const existingCheck = a.querySelector('.nav-check');
     if (existingCheck) icons.appendChild(existingCheck);
-    icons.appendChild(makeNavIcon('nav-review', ['M17 1l4 4-4 4', 'M3 11V9a4 4 0 0 1 4-4h14', 'M7 23l-4-4 4-4', 'M21 13v2a4 4 0 0 1-4 4H3']));
     icons.appendChild(makeNavIcon('nav-note', ['M12 20h9', 'M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z']));
     a.appendChild(icons);
   });

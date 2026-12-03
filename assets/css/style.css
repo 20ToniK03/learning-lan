@@ -192,8 +192,10 @@ html.no-scrollbar *::-webkit-scrollbar { width: 0; height: 0; display: none !imp
 .nav-num { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); width: 20px; flex-shrink: 0; }
 .nav-link.active .nav-num { color: var(--accent); }
 .nav-icons { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.nav-text { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .nav-check { width: 15px; height: 15px; flex-shrink: 0; opacity: 0; color: var(--green); }
-.nav-link.studied .nav-check { opacity: 1; }
+.nav-check.is-review { color: var(--amber); }
+.nav-link.studied .nav-check, .nav-link.review .nav-check { opacity: 1; }
 .nav-link.studied .nav-text { color: var(--muted); }
 .nav-link.active.studied .nav-text { color: var(--accent); }
 .sidebar-note { margin: 18px 10px 0; font-size: 11.5px; color: var(--muted); line-height: 1.55; }
@@ -327,10 +329,7 @@ html.no-scrollbar *::-webkit-scrollbar { width: 0; height: 0; display: none !imp
 .note-input:focus { outline: none; border-color: var(--accent); background: var(--surface); }
 .note-input::placeholder { color: var(--muted); }
 
-/* Индикаторы «повторить» и «заметка» в меню */
-.nav-review { width: 15px; height: 15px; flex-shrink: 0; opacity: 0; color: var(--amber); }
-.nav-link.review .nav-review { opacity: 1; }
-.nav-link.review .nav-check { opacity: 0; }
+/* Индикатор «заметка» в меню */
 .nav-note { width: 14px; height: 14px; flex-shrink: 0; opacity: 0; color: var(--accent); }
 .nav-link.note .nav-note { opacity: 1; }
 
