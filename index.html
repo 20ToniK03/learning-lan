@@ -101,6 +101,11 @@
           <div class="nav-group-title">Проверка</div>
           <a class="nav-link" data-target="ch-17" href="#ch-17"><span class="nav-num">17</span><span class="nav-text">Тесты</span><svg class="nav-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></a>
         </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">Дополнительно</div>
+          <a class="nav-link" data-target="ch-18" href="#ch-18"><span class="nav-num">18</span><span class="nav-text">Стеки протоколов и Novell</span><svg class="nav-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></a>
+        </div>
       </nav>
 
       <p class="sidebar-note">Материал построен по конспекту лекций. Схемы и таблицы помогают понять логику, а фото конспекта - сверить формулировки.</p>
@@ -119,7 +124,7 @@
           <button class="btn btn-ghost" data-search-open type="button">Поиск по курсу</button>
         </div>
         <div class="hero-stats">
-          <div class="hero-stat"><b>17</b><span>глав</span></div>
+          <div class="hero-stat"><b>18</b><span>глав</span></div>
           <div class="hero-stat"><b>18</b><span>схем</span></div>
           <div class="hero-stat"><b>23</b><span>фото конспекта</span></div>
           <div class="hero-stat"><b>~2,5 ч</b><span>чтения</span></div>
@@ -180,6 +185,13 @@
           <div class="part-progress"><i></i></div>
           <div class="part-meta"><span>1 глава</span><span>0 / 1</span></div>
         </div>
+        <div class="course-part" data-chapters="ch-18">
+          <div class="part-num">Дополнительно</div>
+          <h3>Стеки протоколов и Novell</h3>
+          <p>Стек IPX/SPX (Novell), форматы кадров Ethernet и устройство кадра LLC.</p>
+          <div class="part-progress"><i></i></div>
+          <div class="part-meta"><span>1 глава</span><span>0 / 1</span></div>
+        </div>
       </div>
 
       <div class="section-head">
@@ -205,7 +217,7 @@
 
       <div class="section-head">
         <div><div class="section-kicker">Содержание</div><h2>Все главы</h2></div>
-        <p>17 глав · от определений до тестов</p>
+        <p>18 глав · от определений до стеков протоколов</p>
       </div>
       <div class="chapter-list">
         <a class="chapter-card" href="#ch-1"><span class="cc-num">01</span><span><b>Что такое компьютерная сеть</b><span>LAN, WAN, DAN, MAN, CAN и зачем всё это нужно.</span></span></a>
@@ -225,6 +237,7 @@
         <a class="chapter-card" href="#ch-15"><span class="cc-num">15</span><span><b>Шпаргалка и словарь</b><span>Сводные таблицы и ответы на частые путаницы.</span></span></a>
         <a class="chapter-card" href="#ch-16"><span class="cc-num">16</span><span><b>Вопросы и ответы к экзамену</b><span>Сборник вопросов с ответами строго по лекциям.</span></span></a>
         <a class="chapter-card" href="#ch-17"><span class="cc-num">17</span><span><b>Тесты</b><span>5 случайных вопросов, варианты ответов перемешиваются.</span></span></a>
+        <a class="chapter-card" href="#ch-18"><span class="cc-num">18</span><span><b>Стеки протоколов и Novell</b><span>IPX/SPX, форматы кадров Ethernet, кадр и процедуры LLC.</span></span></a>
       </div>
 
       <div class="part-divider"><span class="pd-num">Часть I</span><h2>Основы сетей</h2><span class="pd-line"></span></div>
@@ -1726,7 +1739,7 @@
         <div class="chapter-body">
           <div class="callout tip">
             <span class="callout-title">Как пользоваться</span>
-            Здесь собраны вопросы из экзаменационного сборника (А. Малышев) и ответы на них по тексту лекций по локальным сетям. Темы глобальных сетей и стеков протоколов (TCP/IP, IPX/SPX и т.п.) в лекциях по локальным сетям не разбирались, поэтому в этот конспект не включены.
+            Здесь собраны вопросы из экзаменационного сборника (А. Малышев) и ответы на них по тексту лекций по локальным сетям. Стеки протоколов (TCP/IP, IPX/SPX, Novell) и форматы кадров Ethernet вынесены в отдельную <a href="#ch-18">главу 18</a>, так как в лекциях по локальным сетям их не было. Темы глобальных сетей (X.25, ISDN и т.п.) не включены.
           </div>
 
           <h2>1. Сеть и её классы</h2>
@@ -2334,10 +2347,131 @@
         </div>
         <nav class="chapter-nav">
           <a href="#ch-16"><small>Назад</small><b>Вопросы и ответы к экзамену</b></a>
-          <a class="next" href="#start"><small>В начало</small><b>Карта курса</b></a>
+          <a class="next" href="#ch-18"><small>Далее</small><b>Стеки протоколов, Novell и форматы кадров</b></a>
         </nav>
       </section>
 
+      <div class="part-divider"><span class="pd-num">Часть VI</span><h2>Стеки протоколов</h2><span class="pd-line"></span></div>
+
+      <section class="chapter" id="ch-18" data-chapter="ch-18" data-title="Стеки протоколов, Novell и форматы кадров">
+        <header class="chapter-head">
+          <div class="chapter-kicker"><span class="num">18</span> Часть VI · Стеки протоколов</div>
+          <h1>Стеки протоколов, Novell и форматы кадров</h1>
+          <p class="chapter-lead">Дополнительный материал к экзамену: стеки коммуникационных протоколов, стек IPX/SPX фирмы Novell, четыре формата кадров Ethernet и устройство кадра уровня LLC.</p>
+          <div class="chapter-meta">
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg> ≈ 12 минут</span>
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg> 6 разделов</span>
+            <button class="mark-btn" data-chapter="ch-18" type="button">Отметить изученным</button>
+          </div>
+        </header>
+        <div class="chapter-body">
+          <div class="callout warn">
+            <span class="callout-title">Обратите внимание</span>
+            Этот раздел выходит за рамки «чисто локальных сетей», но преподаватель спрашивает его на экзамене и придирается к мелочам. Материал приведён по экзаменационному сборнику, чтобы ничего не упустить.
+          </div>
+
+          <h2>Стеки коммуникационных протоколов</h2>
+          <p><strong>Стек протоколов</strong> — это согласованный набор протоколов разных уровней, работающих совместно. В экзамене фигурируют несколько стандартных стеков, и важно не путать, к какому стеку что относится.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Стек</th><th>Другие названия / разработчик</th><th>Основные протоколы</th></tr></thead>
+              <tbody>
+                <tr><td>TCP/IP</td><td>Стек Internet, стек DoD</td><td>TCP, IP, RIP, FTP, SNMP, OSPF, Ethernet</td></tr>
+                <tr><td>IPX/SPX</td><td>Разработчик — фирма Novell</td><td>IPX, SPX, SAP, NCP, NLSP, RIP</td></tr>
+                <tr><td>NetBIOS/SMB</td><td>Разработчики — Microsoft и IBM</td><td>NetBIOS, SMB</td></tr>
+                <tr><td>OSI</td><td>Эталонный стек ISO</td><td>X.400, X.500, FTAM, Ethernet</td></tr>
+                <tr><td>DECnet</td><td>Фирма DEC</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Важно запомнить соответствия: <strong>стек TCP/IP называется также стеком Internet или стек DoD</strong>. <strong>Стек IPX/SPX разработан фирмой Novell</strong>. <strong>Стек NetBIOS/SMB разработан фирмами Microsoft и IBM</strong>.</p>
+          <p>Протоколы, которые относятся к стеку OSI: <strong>X.400</strong> (электронная почта), <strong>X.500</strong> (служба каталогов), <strong>FTAM</strong> (передача, доступ и управление файлами), а на канальном уровне — <strong>Ethernet</strong>.</p>
+
+          <h2>Стек IPX/SPX фирмы Novell</h2>
+          <p><strong>Novell</strong> — компания, разработавшая стек протоколов IPX/SPX и сетевую операционную систему <strong>NetWare</strong>. Протоколы стека IPX/SPX работают на разных уровнях модели OSI.</p>
+          <div class="cards">
+            <div class="card"><span class="tag">Сетевой уровень</span><h4>IPX</h4><p>Занимается адресацией, передачей пакетов и дейтограмм по маршрутам сети Novell. Выполняет три функции: задание адреса, установление маршрута по протоколам RIP и NLSP, рассылка дейтограмм.</p></div>
+            <div class="card"><span class="tag">Транспортный уровень</span><h4>SPX</h4><p>Обеспечивает передачу сообщений с установлением соединения, корректную передачу пакетов и обработку ошибок. Используется, потому что IPX работает дейтограммным методом без обработки ошибок.</p></div>
+            <div class="card"><span class="tag">Сервисы</span><h4>SAP и NCP</h4><p>SAP — протокол объявления о сервере, позволяет устройствам обмениваться информацией о сетевых сервисах. NCP — обеспечивает взаимодействие сервера NetWare и персонального компьютера по схеме «клиент-сервер».</p></div>
+            <div class="card"><span class="tag">Маршрутизация</span><h4>NLSP и RIP IPX</h4><p>NLSP — новый протокол обмена маршрутной информацией, аналог протокола OSPF стека TCP/IP. RIP IPX — распространяет по сети информацию о сетях IPX и расстоянии до них каждые 60 секунд.</p></div>
+          </div>
+          <p>На физическом и канальном уровнях стек IPX/SPX использует X.25 и Frame Relay, а также Ethernet, Token Ring и FDDI. Отличие протоколов IPX и IP в том, что они относятся к разным стекам: IPX — к стеку IPX/SPX, IP — к стеку TCP/IP.</p>
+
+          <h2>Четыре формата кадров Ethernet</h2>
+          <p>Существует четыре стандарта на формат кадров Ethernet. Некоторые из них имеют несколько названий, и это частая тема для придирок.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Формат</th><th>Синонимы</th><th>Особенность</th></tr></thead>
+              <tbody>
+                <tr><td>Ethernet II</td><td>Ethernet DIX</td><td>Вместо поля длины — поле типа протокола (Type); не использует заголовки LLC</td></tr>
+                <tr><td>802.3/LLC</td><td>802.3/802.2, Novell 802.2</td><td>Использует заголовки подуровня LLC</td></tr>
+                <tr><td>Raw 802.3</td><td>Novell 802.3</td><td>Не использует заголовки подуровня LLC</td></tr>
+                <tr><td>Ethernet SNAP</td><td>—</td><td>Содержит дополнительные поля: идентификатор организации и тип протокола</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Главные различия по полю данных и заголовкам:</p>
+          <ul>
+            <li><strong>Raw 802.3 и 802.3/LLC:</strong> Raw 802.3 не использует заголовки LLC, а 802.3/LLC использует. Поле данных у Raw 802.3 — 46–1500 байт, у 802.3/LLC — 46–1497 байт, потому что 3 байта заняты заголовком LLC.</li>
+            <li><strong>Ethernet II (DIX) и 802.3/LLC:</strong> у Ethernet II на месте поля длины стоит поле типа протокола, и он не использует LLC; данные 46–1500 байт. У 802.3/LLC поле LLC есть, данные 46–1497 байт.</li>
+            <li><strong>Ethernet II (DIX) и SNAP:</strong> у SNAP есть поле идентификатора организации и поле типа, а у Ethernet II их нет; данные SNAP — 46–1492 байт (3 байта LLC + 5 байтов на идентификатор организации и тип).</li>
+            <li><strong>Novell 802.2 и Novell 802.3:</strong> кадр Novell 802.2 — это кадр 802.3/LLC, а кадр Novell 802.3 — это кадр Raw 802.3.</li>
+          </ul>
+
+          <h2>Кадр уровня LLC</h2>
+          <p>Уровень LLC добавляет к данным заголовок величиной 3 байта. Кадры LLC обрамляются двумя однобайтными флагами. Формат кадра LLC совпадает с форматом кадра HDLC и LAP-B, которые используются в глобальных сетях.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Поле</th><th>Название</th><th>Назначение</th></tr></thead>
+              <tbody>
+                <tr><td>Флаг</td><td>01111110</td><td>Определение границ кадра на уровне MAC</td></tr>
+                <tr><td>DSAP</td><td>Адрес точки входа сервиса назначения</td><td>Указывает сервис (протокол верхнего уровня), которому адресованы данные</td></tr>
+                <tr><td>SSAP</td><td>Адрес точки входа сервиса источника</td><td>Указывает сервис (протокол верхнего уровня), который отправил данные</td></tr>
+                <tr><td>Control</td><td>Управляющее поле</td><td>Обозначает тип кадра, порядковые номера отправленных и принятых кадров</td></tr>
+                <tr><td>Данные</td><td>Поле данных</td><td>Пакеты протоколов верхних уровней (IP, IPX и т.д.)</td></tr>
+                <tr><td>Флаг</td><td>01111110</td><td>Определение границ кадра на уровне MAC</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Поля DSAP и SSAP нужны, чтобы узел-приёмник понимал, какой протокол верхнего уровня вложил свой пакет в поле данных, и передал извлечённый пакет нужному протоколу.</p>
+          <p>Существует три типа кадров уровня LLC: <strong>информационные</strong> — для передачи данных в процедурах с установлением соединения, обязательно содержат поле данных; <strong>управляющие</strong> — для передачи команд и ответов; <strong>ненумерованные</strong> — для установления и разъединения соединения и информирования об ошибках.</p>
+
+          <h2>Процедуры уровня LLC</h2>
+          <p>Уровень LLC предоставляет верхним уровням три типа процедур:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Процедура</th><th>Сервис</th><th>Где применяется</th></tr></thead>
+              <tbody>
+                <tr><td>LLC1</td><td>Без установления соединения и без подтверждения</td><td>Чаще всего в локальных сетях, так как низкая вероятность ошибок</td></tr>
+                <tr><td>LLC2</td><td>С установлением соединения и с подтверждением</td><td>Протоколы HDLC (LAP-B, LAP-D, LAP-M); иногда Token Ring</td></tr>
+                <tr><td>LLC3</td><td>Без установления соединения, но с подтверждением</td><td>Системы реального времени</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Заголовок MAC-подуровня</h2>
+          <p>Стандарт 802.3 определяет восемь полей заголовка MAC-подуровня.</p>
+          <ol>
+            <li><strong>Поле преамбулы</strong> — 7 байт синхронизирующих данных (каждый байт 10101010), даёт время схемам прийти в синхронизм.</li>
+            <li><strong>Начальный ограничитель</strong> — 1 байт, значение 10101011, указание на предстоящий приём кадра.</li>
+            <li><strong>Адрес назначения</strong> — MAC-адрес станции-приёмника (2 или 6 байт). Первый бит указывает, индивидуальный это адрес (0) или групповой (1); при широковещательной передаче все биты равны единице.</li>
+            <li><strong>Адрес источника</strong> — MAC-адрес станции-источника (2 или 6 байт). Первый бит всегда 0.</li>
+            <li><strong>Поле длины</strong> — 2 байта, определяет длину поля данных.</li>
+            <li><strong>Поле данных</strong> — от 0 до 1500 байт.</li>
+            <li><strong>Поле заполнения</strong> — добавляется, если данных меньше 46 байт, чтобы обеспечить минимальную длину 46 байт; при большей длине не используется.</li>
+            <li><strong>Поле контрольной суммы</strong> — 4 байта, вычисляется по алгоритму CRC-32.</li>
+          </ol>
+
+          <div class="callout exam">
+            <span class="callout-title">Что чаще всего спрашивают</span>
+            «Кто разработчик стека IPX/SPX» — фирма Novell. «Как называется стек TCP/IP иначе» — Internet или DoD. «Кадр Novell 802.2 это что» — 802.3/LLC, а «Novell 802.3» — Raw 802.3. «Сколько полей в заголовке MAC» — восемь. «Какие процедуры LLC бывают» — LLC1, LLC2, LLC3.
+          </div>
+        </div>
+        <nav class="chapter-nav">
+          <a href="#ch-17"><small>Назад</small><b>Тесты</b></a>
+          <a class="next" href="#start"><small>В начало</small><b>Карта курса</b></a>
+        </nav>
+      </section>
 
 
     </main>
@@ -2351,6 +2485,7 @@
         <a href="#ch-15">Шпаргалка</a>
         <a href="#ch-16">Вопросы к экзамену</a>
         <a href="#ch-17">Тесты</a>
+        <a href="#ch-18">Стеки протоколов</a>
         <a href="#" data-search-open>Поиск</a>
       </div>
     </div>
