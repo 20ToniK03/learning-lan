@@ -63,58 +63,47 @@
     });
   }
 
-  /* ---------- Прогресс изучения ---------- */
+  /* ---------- Статус главы и заметки ---------- */
   const chapters = $$('.chapter[data-chapter]');
   const total = chapters.length;
   const progressFill = $('#progressFill');
   const progressPct = $('#progressPct');
   const progressCount = $('#progressCount');
   const progressFootCount = $('#progressFootCount');
-  const markButtons = $$('.mark-btn[data-chapter]');
   const navLinks = $$('.nav-link[data-target]');
   const courseParts = $$('.course-part[data-chapters]');
 
-  function getStudied() {
+  const STATUS_KEY = 'ls-status-v1';
+  const NOTES_KEY = 'ls-notes-v1';
+
+  function getStatus() {
     try {
-      const raw = JSON.parse(localStorage.getItem(STORE.studied) || '[]');
-      return Array.isArray(raw) ? raw.filter(id => typeof id === 'string') : [];
-    } catch (e) { return []; }
+      const raw = JSON.parse(localStorage.getItem(STATUS_KEY) || 'null');
+      if (raw && typeof raw === 'object' && !Array.isArray(raw)) return raw;
+    } catch (e) {}
+    // миграция со старого ключа «изучено»
+    try {
+      const old = JSON.parse(localStorage.getItem(STORE.studied) || '[]');
+      const obj = {};
+      (Array.isArray(old) ? old : []).forEach(id => { if (typeof id === 'string') obj[id] = 'studied'; });
+      return obj;
+    } catch (e) { return {}; }
   }
-  function setStudied(list) {
-    localStorage.setItem(STORE.studied, JSON.stringify(Array.from(new Set(list))));
+  function setStatus(id, status) {
+    const s = getStatus();
+    if (status) s[id] = status; else delete s[id];
+    localStorage.setItem(STATUS_KEY, JSON.stringify(s));
   }
-
-  function updateProgress() {
-    const studied = getStudied();
-    const count = chapters.filter(c => studied.includes(c.dataset.chapter)).length;
-    const pct = total ? Math.round(count / total * 100) : 0;
-
-    if (progressFill) progressFill.style.width = pct + '%';
-    if (progressPct) progressPct.textContent = pct + '%';
-    if (progressCount) progressCount.textContent = count + ' из ' + total;
-    if (progressFootCount) progressFootCount.textContent = count + ' / ' + total + ' глав';
-
-    chapters.forEach(ch => {
-      const id = ch.dataset.chapter;
-      const isStudied = studied.includes(id);
-      ch.classList.toggle('studied', isStudied);
-      const btn = $('.mark-btn[data-chapter="' + id + '"]', ch);
-      if (btn) {
-        btn.classList.toggle('studied', isStudied);
-        btn.innerHTML = (isStudied ? checkIcon() : circleIcon()) + (isStudied ? ' Изучено' : ' Отметить изученным');
-      }
-      const nav = $('.nav-link[data-target="' + id + '"]');
-      if (nav) nav.classList.toggle('studied', isStudied);
-    });
-
-    courseParts.forEach(part => {
-      const ids = part.dataset.chapters.split(',').map(s => s.trim()).filter(Boolean);
-      const done = ids.filter(id => studied.includes(id)).length;
-      const bar = $('.part-progress i', part);
-      const meta = $('.part-meta span:last-child', part);
-      if (bar) bar.style.width = (ids.length ? Math.round(done / ids.length * 100) : 0) + '%';
-      if (meta) meta.textContent = done + ' / ' + ids.length;
-    });
+  function getNotes() {
+    try {
+      const n = JSON.parse(localStorage.getItem(NOTES_KEY) || 'null');
+      return (n && typeof n === 'object' && !Array.isArray(n)) ? n : {};
+    } catch (e) { return {}; }
+  }
+  function setNote(id, text) {
+    const n = getNotes();
+    if (text && text.trim()) n[id] = text; else delete n[id];
+    localStorage.setItem(NOTES_KEY, JSON.stringify(n));
   }
 
   function checkIcon() {
@@ -123,24 +112,138 @@
   function circleIcon() {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/></svg>';
   }
+  function reviewIcon() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>';
+  }
+  function noteIcon() {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>';
+  }
 
-  markButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.chapter;
-      const studied = getStudied();
-      const idx = studied.indexOf(id);
-      if (idx >= 0) studied.splice(idx, 1); else studied.push(id);
-      setStudied(studied);
-      updateProgress();
+  function updateStatusUI() {
+    const status = getStatus();
+    const notes = getNotes();
+    const studiedCount = chapters.filter(c => status[c.dataset.chapter] === 'studied').length;
+    const reviewCount = chapters.filter(c => status[c.dataset.chapter] === 'review').length;
+    const pct = total ? Math.round(studiedCount / total * 100) : 0;
+
+    if (progressFill) progressFill.style.width = pct + '%';
+    if (progressPct) progressPct.textContent = pct + '%';
+    if (progressCount) progressCount.textContent = studiedCount + ' из ' + total;
+    if (progressFootCount) progressFootCount.textContent = studiedCount + ' / ' + total + ' глав' + (reviewCount ? ' · повторить ' + reviewCount : '');
+
+    chapters.forEach(ch => {
+      const id = ch.dataset.chapter;
+      const st = status[id] || null;
+      ch.classList.toggle('studied', st === 'studied');
+      ch.classList.toggle('review', st === 'review');
+
+      const btnStudied = $('.st-studied[data-chapter="' + id + '"]', ch);
+      const btnReview = $('.st-review[data-chapter="' + id + '"]', ch);
+      const btnNote = $('.st-note[data-chapter="' + id + '"]', ch);
+
+      if (btnStudied) {
+        btnStudied.classList.toggle('active', st === 'studied');
+        btnStudied.innerHTML = (st === 'studied' ? checkIcon() : circleIcon()) + ' Изучено';
+      }
+      if (btnReview) {
+        btnReview.classList.toggle('active', st === 'review');
+        btnReview.innerHTML = reviewIcon() + ' Повторить';
+      }
+      if (btnNote) btnNote.classList.toggle('has-note', !!notes[id]);
+
+      const nav = $('.nav-link[data-target="' + id + '"]');
+      if (nav) {
+        nav.classList.toggle('studied', st === 'studied');
+        nav.classList.toggle('review', st === 'review');
+      }
     });
+
+    courseParts.forEach(part => {
+      const ids = part.dataset.chapters.split(',').map(s => s.trim()).filter(Boolean);
+      const done = ids.filter(id => status[id] === 'studied').length;
+      const bar = $('.part-progress i', part);
+      const meta = $('.part-meta span:last-child', part);
+      if (bar) bar.style.width = (ids.length ? Math.round(done / ids.length * 100) : 0) + '%';
+      if (meta) meta.textContent = done + ' / ' + ids.length;
+    });
+  }
+
+  // Заменяем кнопку «изучено» на группу статусов + добавляем редактор заметки
+  chapters.forEach(ch => {
+    const id = ch.dataset.chapter;
+    const oldBtn = $('.mark-btn[data-chapter="' + id + '"]', ch);
+    if (oldBtn) {
+      const group = document.createElement('div');
+      group.className = 'status-group';
+      group.innerHTML =
+        '<button class="mark-btn st-studied" data-chapter="' + id + '" type="button">Изучено</button>' +
+        '<button class="mark-btn st-review" data-chapter="' + id + '" type="button">Повторить</button>' +
+        '<button class="mark-btn st-note" data-chapter="' + id + '" type="button">Заметка</button>';
+      oldBtn.replaceWith(group);
+    }
+    const meta = $('.chapter-meta', ch);
+    if (meta) {
+      const editor = document.createElement('div');
+      editor.className = 'note-editor';
+      editor.dataset.chapter = id;
+      editor.hidden = true;
+      editor.innerHTML = '<textarea class="note-input" id="note-' + id + '" data-chapter="' + id + '" placeholder="Заметка по этой главе (сохраняется автоматически)..."></textarea>';
+      meta.insertAdjacentElement('afterend', editor);
+    }
+  });
+
+  // Иконка «повторить» в боковом меню
+  navLinks.forEach(a => {
+    const r = document.createElement('svg');
+    r.className = 'nav-review';
+    r.setAttribute('viewBox', '0 0 24 24');
+    r.setAttribute('fill', 'none');
+    r.setAttribute('stroke', 'currentColor');
+    r.setAttribute('stroke-width', '2.5');
+    r.setAttribute('stroke-linecap', 'round');
+    r.innerHTML = '<path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>';
+    a.appendChild(r);
+  });
+
+  // Обработчики статусов и заметок (делегирование)
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.st-studied, .st-review, .st-note');
+    if (!btn) return;
+    const id = btn.dataset.chapter;
+    if (btn.classList.contains('st-studied')) {
+      setStatus(id, getStatus()[id] === 'studied' ? null : 'studied');
+    } else if (btn.classList.contains('st-review')) {
+      setStatus(id, getStatus()[id] === 'review' ? null : 'review');
+    } else if (btn.classList.contains('st-note')) {
+      const ch = document.getElementById(id);
+      const editor = $('.note-editor[data-chapter="' + id + '"]', ch || document);
+      if (editor) {
+        const show = editor.hidden;
+        editor.hidden = !show;
+        if (show) {
+          const input = $('.note-input', editor);
+          if (input) { input.value = getNotes()[id] || ''; input.focus(); }
+        }
+      }
+    }
+    updateStatusUI();
+  });
+
+  document.addEventListener('input', (e) => {
+    const ta = e.target.closest('.note-input');
+    if (!ta) return;
+    setNote(ta.dataset.chapter, ta.value);
+    updateStatusUI();
   });
 
   const resetBtn = $('#resetProgress');
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
-      if (confirm('Сбросить отметки о прохождении всех глав?')) {
+      if (confirm('Сбросить отметки и заметки всех глав?')) {
+        localStorage.removeItem(STATUS_KEY);
+        localStorage.removeItem(NOTES_KEY);
         localStorage.removeItem(STORE.studied);
-        updateProgress();
+        updateStatusUI();
       }
     });
   }
@@ -453,6 +556,6 @@
   // Схемы можно открывать в лайтбоксе, чтобы рассмотреть мелкие подписи
   $$('.diagram img').forEach(img => img.setAttribute('data-zoom', ''));
   buildSearchIndex();
-  updateProgress();
+  updateStatusUI();
   renderSearch('');
 })();
