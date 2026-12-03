@@ -155,6 +155,7 @@
       if (nav) {
         nav.classList.toggle('studied', st === 'studied');
         nav.classList.toggle('review', st === 'review');
+        nav.classList.toggle('note', !!notes[id]);
       }
     });
 
@@ -192,8 +193,13 @@
     }
   });
 
-  // Иконка «повторить» в боковом меню
+  // Иконки статуса и заметки в боковом меню (справа от текста)
   navLinks.forEach(a => {
+    const icons = document.createElement('span');
+    icons.className = 'nav-icons';
+    const existingCheck = a.querySelector('.nav-check');
+    if (existingCheck) icons.appendChild(existingCheck);
+
     const r = document.createElement('svg');
     r.className = 'nav-review';
     r.setAttribute('viewBox', '0 0 24 24');
@@ -202,7 +208,20 @@
     r.setAttribute('stroke-width', '2.5');
     r.setAttribute('stroke-linecap', 'round');
     r.innerHTML = '<path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>';
-    a.appendChild(r);
+    icons.appendChild(r);
+
+    const n = document.createElement('svg');
+    n.className = 'nav-note';
+    n.setAttribute('viewBox', '0 0 24 24');
+    n.setAttribute('fill', 'none');
+    n.setAttribute('stroke', 'currentColor');
+    n.setAttribute('stroke-width', '2.5');
+    n.setAttribute('stroke-linecap', 'round');
+    n.setAttribute('stroke-linejoin', 'round');
+    n.innerHTML = '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>';
+    icons.appendChild(n);
+
+    a.appendChild(icons);
   });
 
   // Обработчики статусов и заметок (делегирование)
