@@ -80,7 +80,50 @@
     { q: 'Что такое прозрачный коммутатор?', o: ['Коммутатор, который не знает адрес и передаёт кадр на все порты', 'Коммутатор с IP-адресом', 'Маршрутизатор', 'Повторитель'], a: 0 },
     { q: 'Какие стандарты Ethernet относятся к 2,5G и 5G?', o: ['IEEE 802.3bz, поверх Cat 5e и Cat 6', 'IEEE 802.3ae', 'IEEE 802.11', 'IEEE 802.3ba'], a: 0 },
     { q: 'Каким кодом кодируется классический Ethernet?', o: ['Манчестерским', 'NRZI', 'MLT-3', '64B/66B'], a: 0 },
-    { q: 'Какое логическое кодирование использует Fast Ethernet?', o: ['4B/5B и 8B/6T', '8B/10B', '64B/66B', 'Только манчестерский'], a: 0 }
+    { q: 'Какое логическое кодирование использует Fast Ethernet?', o: ['4B/5B и 8B/6T', '8B/10B', '64B/66B', 'Только манчестерский'], a: 0 },
+
+    // --- Открытые ответы: знание цифр (введите число или слово) ---
+    { type: 'open', q: 'Сколько уровней в модели OSI? Введите число.', a: ['7', 'семь'] },
+    { type: 'open', q: 'Сколько байт в MAC-адресе? Введите число.', a: ['6', 'шесть'] },
+    { type: 'open', q: 'Минимальная длина кадра Ethernet в байтах? Введите число.', a: ['64', 'шестьдесятчетыре'] },
+    { type: 'open', q: 'Максимальная длина кадра Ethernet в байтах? Введите число.', a: ['1518'] },
+    { type: 'open', q: 'Минимальная длина поля данных кадра Ethernet в байтах? Введите число.', a: ['46', 'сорокшесть'] },
+    { type: 'open', q: 'Максимальная длина поля данных кадра Ethernet в байтах? Введите число.', a: ['1500', 'тысячапятьсот'] },
+    { type: 'open', q: 'Скорость Fast Ethernet в Мбит/с? Введите число.', a: ['100', 'сто'] },
+    { type: 'open', q: 'Скорость Gigabit Ethernet в Мбит/с? Введите число.', a: ['1000', 'тысяча'] },
+    { type: 'open', q: 'Скорость классического Ethernet в Мбит/с? Введите число.', a: ['10', 'десять'] },
+    { type: 'open', q: 'Скорость Token Ring при маркерном доступе в Мбит/с? Введите число.', a: ['4', 'четыре'] },
+    { type: 'open', q: 'Скорость Token Ring при раннем освобождении маркера в Мбит/с? Введите число.', a: ['16', 'шестнадцать'] },
+    { type: 'open', q: 'Скорость порта USB 4 в Гбит/с? Введите число.', a: ['80', 'восемьдесят'] },
+    { type: 'open', q: 'Максимальная скорость классического модема в Кбит/с? Введите число.', a: ['56', 'пятьдесятшесть'] },
+    { type: 'open', q: 'Скорость коаксиального кабеля в Мбит/с? Введите число.', a: ['50', 'пятьдесят'] },
+    { type: 'open', q: 'Максимальная дальность одномодового оптоволокна в км? Введите число.', a: ['200', 'двести'] },
+    { type: 'open', q: 'Максимальное число портов концентратора? Введите число.', a: ['72', 'семьдесятдва'] },
+    { type: 'open', q: 'В каком году прекращено производство концентраторов? Введите число.', a: ['2006'] },
+    { type: 'open', q: 'В каком году принят стандарт 10 Gigabit Ethernet? Введите число.', a: ['2002'] },
+    { type: 'open', q: 'В каком году принят стандарт 40/100 Gigabit Ethernet? Введите число.', a: ['2010'] },
+    { type: 'open', q: 'Максимальное число станций в полносвязной топологии? Введите число.', a: ['5', 'пять'] },
+    { type: 'open', q: 'Максимальное число станций в режиме Ad-hoc? Введите число.', a: ['5', 'пять'] },
+    { type: 'open', q: 'Скорость передачи по витой паре, до скольки Гбит/с? Введите число.', a: ['100', 'сто'] },
+    { type: 'open', q: 'Какой TCP-порт использует протокол SMB? Введите число.', a: ['445'] },
+    { type: 'open', q: 'Какой UDP-порт использует DNS? Введите число.', a: ['53', 'пятьдесяттри'] },
+    { type: 'open', q: 'Какой TCP-порт использует HTTP? Введите число.', a: ['80', 'восемьдесят'] },
+    { type: 'open', q: 'Какой TCP-порт использует SMTP? Введите число.', a: ['25', 'двадцатьпять'] },
+    { type: 'open', q: 'Какой TCP-порт использует POP3? Введите число.', a: ['110', 'стодесять'] },
+    { type: 'open', q: 'Кто разработчик Ethernet? Напишите название фирмы.', a: ['xerox', 'ксерокс', 'ксерох'] },
+    { type: 'open', q: 'Кто разработчик Token Ring? Напишите название фирмы.', a: ['ibm', 'айбиэм', 'аибиэм', 'айбим'] },
+    { type: 'open', q: 'Сколько спецификаций у Gigabit Ethernet? Введите число.', a: ['7', 'семь'] },
+    { type: 'open', q: 'Сколько полей в заголовке MAC-подуровня? Введите число.', a: ['8', 'восемь'] },
+    { type: 'open', q: 'Сколько байт в заголовке уровня LLC? Введите число.', a: ['3', 'три'] },
+
+    // --- Дополнительные вопросы: стеки протоколов и форматы кадров ---
+    { q: 'Кто разработчик стека IPX/SPX?', o: ['Фирма Novell', 'Microsoft', 'IBM', 'Xerox'], a: 0 },
+    { q: 'Как иначе называется кадр Raw 802.3?', o: ['Novell 802.3', 'Novell 802.2', 'Ethernet II', 'Ethernet SNAP'], a: 0 },
+    { q: 'Кадр Novell 802.2 - это какой формат?', o: ['802.3/LLC', 'Raw 802.3', 'Ethernet II', 'Ethernet SNAP'], a: 0 },
+    { q: 'Как иначе называется стек TCP/IP?', o: ['Стек Internet или DoD', 'Стек OSI', 'Стек DECnet', 'Стек NetBIOS'], a: 0 },
+    { q: 'Какое поле стоит у Ethernet II на месте поля длины?', o: ['Поле типа протокола (Type)', 'Поле контрольной суммы', 'Поле DSAP', 'Поле SSAP'], a: 0 },
+    { q: 'Какие процедуры уровня LLC существуют?', o: ['LLC1, LLC2, LLC3', 'Только LLC1', 'Только LLC2', 'LLC1 и LLC4'], a: 0 },
+    { q: 'Кто разработчик стека NetBIOS/SMB?', o: ['Microsoft и IBM', 'Novell', 'Xerox', 'DEC'], a: 0 }
   ];
 
   // Сопоставление каждого вопроса с главой (по порядку QUESTIONS)
@@ -104,7 +147,24 @@
     ['ch-9','Мосты и коммутаторы'],
     ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'],
     ['ch-9','Мосты и коммутаторы'],
-    ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet']
+    ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'],
+    // открытые вопросы (цифры)
+    ['ch-3','Модель OSI'],
+    ['ch-8','Адаптеры, повторители, концентраторы'],
+    ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'],
+    ['ch-13','Token Ring'], ['ch-13','Token Ring'],
+    ['ch-2','Как соединяются компьютеры'], ['ch-2','Как соединяются компьютеры'],
+    ['ch-7','Физическая среда'], ['ch-7','Физическая среда'],
+    ['ch-8','Адаптеры, повторители, концентраторы'], ['ch-8','Адаптеры, повторители, концентраторы'],
+    ['ch-12','Технологии Ethernet'], ['ch-12','Технологии Ethernet'],
+    ['ch-6','Топологии сетей'],
+    ['ch-10','Точки доступа и Wi-Fi'],
+    ['ch-7','Физическая среда'],
+    ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'], ['ch-14','Сеть предприятия и VPN'],
+    ['ch-12','Технологии Ethernet'], ['ch-13','Token Ring'], ['ch-12','Технологии Ethernet'],
+    ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'],
+    // дополнительные вопросы (стеки, кадры)
+    ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров'], ['ch-18','Стеки протоколов, Novell и форматы кадров']
   ];
 
   var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
@@ -118,14 +178,25 @@
     return a;
   }
 
+  function normalizeAnswer(str) {
+    return String(str).toLowerCase().replace(/ё/g, 'е').replace(/[\s\-.,\/\\()]/g, '').trim();
+  }
+  function checkOpenAnswer(userAnswer, accepted) {
+    var norm = normalizeAnswer(userAnswer);
+    return accepted.some(function (a) { return normalizeAnswer(a) === norm; });
+  }
+
   function pickQuestions(n) {
     var idxs = shuffle(QUESTIONS.map(function (_, i) { return i; }));
     return idxs.slice(0, n).map(function (i) {
       var item = QUESTIONS[i];
+      if (item.type === 'open') {
+        return { type: 'open', q: item.q, a: item.a, ch: CHAPTERS[i][0], t: CHAPTERS[i][1] };
+      }
       var idx = shuffle(item.o.map(function (_, k) { return k; }));
       var options = idx.map(function (k) { return item.o[k]; });
       var answer = idx.indexOf(item.a);
-      return { q: item.q, options: options, answer: answer, ch: CHAPTERS[i][0], t: CHAPTERS[i][1] };
+      return { type: 'choice', q: item.q, options: options, answer: answer, ch: CHAPTERS[i][0], t: CHAPTERS[i][1] };
     });
   }
 
@@ -155,7 +226,7 @@
 
   function startQuiz() {
     state.questions = pickQuestions(5);
-    state.chosen = state.questions.map(function () { return -1; });
+    state.chosen = state.questions.map(function (q) { return q.type === 'open' ? '' : -1; });
     renderQuestions();
   }
 
@@ -164,13 +235,18 @@
     state.questions.forEach(function (q, qi) {
       html += '<div class="quiz-question" data-q="' + qi + '">' +
         '<div class="quiz-qnum">Вопрос ' + (qi + 1) + ' из 5</div>' +
-        '<div class="quiz-qtext">' + q.q + '</div>' +
-        '<div class="quiz-options">' +
+        '<div class="quiz-qtext">' + q.q + '</div>';
+      if (q.type === 'open') {
+        html += '<input class="quiz-open-input" data-q="' + qi + '" type="text" placeholder="Введите ответ..." autocomplete="off">';
+      } else {
+        html += '<div class="quiz-options">' +
           q.options.map(function (opt, oi) {
             return '<button class="quiz-opt" data-q="' + qi + '" data-o="' + oi + '" type="button">' +
               '<span class="qo-letter">' + LETTERS[oi] + '</span><span>' + opt + '</span></button>';
           }).join('') +
-        '</div></div>';
+          '</div>';
+      }
+      html += '</div>';
     });
     html += '<div class="quiz-actions">' +
       '<button class="btn btn-solid" id="quizSubmit" type="button">Проверить ответы</button>' +
@@ -183,6 +259,13 @@
         var qi = Number(btn.getAttribute('data-q'));
         var oi = Number(btn.getAttribute('data-o'));
         selectOption(qi, oi);
+      });
+    });
+    Array.prototype.forEach.call(root.querySelectorAll('.quiz-open-input'), function (input) {
+      input.addEventListener('input', function () {
+        var qi = Number(input.getAttribute('data-q'));
+        state.chosen[qi] = input.value;
+        updateProgress();
       });
     });
     document.getElementById('quizSubmit').addEventListener('click', submitQuiz);
@@ -199,7 +282,7 @@
   }
 
   function updateProgress() {
-    var picked = state.chosen.filter(function (c) { return c >= 0; }).length;
+    var picked = state.chosen.filter(function (c) { return c !== '' && c !== -1; }).length;
     var pEl = document.getElementById('quizPicked');
     var fEl = document.getElementById('quizFill');
     if (pEl) pEl.textContent = picked;
@@ -207,7 +290,7 @@
   }
 
   function submitQuiz() {
-    var unanswered = state.chosen.filter(function (c) { return c < 0; }).length;
+    var unanswered = state.chosen.filter(function (c) { return c === '' || c === -1; }).length;
     if (unanswered > 0) {
       var fb = document.getElementById('quizFeedback');
       if (fb) fb.textContent = 'Осталось без ответа: ' + unanswered + '. Ответьте на все вопросы.';
@@ -215,15 +298,26 @@
     }
     var score = 0;
     state.questions.forEach(function (q, qi) {
-      if (state.chosen[qi] === q.answer) score++;
+      var ok;
+      if (q.type === 'open') ok = checkOpenAnswer(state.chosen[qi], q.a);
+      else ok = state.chosen[qi] === q.answer;
+      if (ok) score++;
       var box = root.querySelector('.quiz-question[data-q="' + qi + '"]');
-      Array.prototype.forEach.call(box.querySelectorAll('.quiz-opt'), function (btn) {
-        var oi = Number(btn.getAttribute('data-o'));
-        btn.classList.add('disabled');
-        if (oi === q.answer) btn.classList.add('correct');
-        else if (oi === state.chosen[qi]) btn.classList.add('wrong');
-        else btn.classList.add('dim');
-      });
+      if (q.type === 'open') {
+        var input = box.querySelector('.quiz-open-input');
+        if (input) {
+          input.disabled = true;
+          input.classList.add(ok ? 'correct' : 'wrong');
+        }
+      } else {
+        Array.prototype.forEach.call(box.querySelectorAll('.quiz-opt'), function (btn) {
+          var oi = Number(btn.getAttribute('data-o'));
+          btn.classList.add('disabled');
+          if (oi === q.answer) btn.classList.add('correct');
+          else if (oi === state.chosen[qi]) btn.classList.add('wrong');
+          else btn.classList.add('dim');
+        });
+      }
     });
     renderResult(score);
     var anchor = document.getElementById('quizResult');
@@ -239,10 +333,13 @@
     else { verdict = 'Стоит повторить материал. Откройте главы по темам ошибок и пройдите тест ещё раз.'; cls = 'bad'; }
 
     var review = state.questions.map(function (q, qi) {
-      var ok = state.chosen[qi] === q.answer;
+      var ok;
+      if (q.type === 'open') ok = checkOpenAnswer(state.chosen[qi], q.a);
+      else ok = state.chosen[qi] === q.answer;
+      var answerText = q.type === 'open' ? '<br><em>Ответ: ' + q.a.join(' или ') + '</em>' : '';
       return '<div class="quiz-review-item">' +
         '<span class="qr-mark ' + (ok ? 'ok' : 'bad') + '">' + (ok ? '✓' : '✕') + '</span>' +
-        '<span class="qr-text">' + q.q + '<br><a href="#' + q.ch + '">Глава ' + q.ch.slice(3) + ' · ' + q.t + '</a></span>' +
+        '<span class="qr-text">' + q.q + answerText + '<br><a href="#' + q.ch + '">Глава ' + q.ch.slice(3) + ' · ' + q.t + '</a></span>' +
         '</div>';
     }).join('');
 
@@ -263,6 +360,8 @@
       resEl.setAttribute('hidden', '');
       resEl.innerHTML = '';
       startQuiz();
+      var top = document.getElementById('ch-17');
+      if (top && top.scrollIntoView) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     // скрыть кнопку проверки
     var sub = document.getElementById('quizSubmit');
