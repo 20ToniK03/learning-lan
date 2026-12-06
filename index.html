@@ -6,7 +6,7 @@
   <title>Локальные сети - курс к экзамену</title>
   <meta name="description" content="Лекционный курс по локальным сетям: модель OSI, топологии, кабельные среды, коммутаторы, маршрутизаторы, Ethernet, Token Ring, VPN. Схемы, таблицы и фото конспекта.">
   <meta name="color-scheme" content="light dark">
-  <link rel="stylesheet" href="assets/css/style.css?v=9">
+  <link rel="stylesheet" href="assets/css/style.css?v=10">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -106,6 +106,11 @@
           <div class="nav-group-title">Дополнительно</div>
           <a class="nav-link" data-target="ch-18" href="#ch-18"><span class="nav-num">18</span><span class="nav-text">Стеки протоколов и Novell</span><svg class="nav-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></a>
         </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">Лабораторные</div>
+          <a class="nav-link" data-target="ch-19" href="#ch-19"><span class="nav-num">19</span><span class="nav-text">Лабораторные работы</span><svg class="nav-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></a>
+        </div>
       </nav>
 
       <p class="sidebar-note">Материал построен по конспекту лекций. Схемы и таблицы помогают понять логику, а фото конспекта - сверить формулировки.</p>
@@ -181,7 +186,7 @@
         <div class="course-part" data-chapters="ch-17">
           <div class="part-num">Проверка</div>
           <h3>Тесты</h3>
-          <p>5 случайных вопросов с перемешанными вариантами ответов - проверьте себя.</p>
+          <p>Быстрый тест на 5 вопросов или свой: темы, количество и открытые ответы.</p>
           <div class="part-progress"><i></i></div>
           <div class="part-meta"><span>1 глава</span><span>0 / 1</span></div>
         </div>
@@ -189,6 +194,13 @@
           <div class="part-num">Дополнительно</div>
           <h3>Стеки протоколов и Novell</h3>
           <p>Стек IPX/SPX (Novell), форматы кадров Ethernet и устройство кадра LLC.</p>
+          <div class="part-progress"><i></i></div>
+          <div class="part-meta"><span>1 глава</span><span>0 / 1</span></div>
+        </div>
+        <div class="course-part" data-chapters="ch-19">
+          <div class="part-num">Практика</div>
+          <h3>Лабораторные работы</h3>
+          <p>Настройка сети, Kerio, методы доступа, HTML, AnyDesk и Zabbix - по методичкам.</p>
           <div class="part-progress"><i></i></div>
           <div class="part-meta"><span>1 глава</span><span>0 / 1</span></div>
         </div>
@@ -217,7 +229,7 @@
 
       <div class="section-head">
         <div><div class="section-kicker">Содержание</div><h2>Все главы</h2></div>
-        <p>18 глав · от определений до стеков протоколов</p>
+        <p>19 глав · от определений до лабораторных работ</p>
       </div>
       <div class="chapter-list">
         <a class="chapter-card" href="#ch-1"><span class="cc-num">01</span><span><b>Что такое компьютерная сеть</b><span>LAN, WAN, DAN, MAN, CAN и зачем всё это нужно.</span></span></a>
@@ -236,8 +248,9 @@
         <a class="chapter-card" href="#ch-14"><span class="cc-num">14</span><span><b>Сеть предприятия и VPN</b><span>Структура сети, порты, соединение офисов, VPN.</span></span></a>
         <a class="chapter-card" href="#ch-15"><span class="cc-num">15</span><span><b>Шпаргалка и словарь</b><span>Сводные таблицы и ответы на частые путаницы.</span></span></a>
         <a class="chapter-card" href="#ch-16"><span class="cc-num">16</span><span><b>Вопросы и ответы к экзамену</b><span>Сборник вопросов с ответами строго по лекциям.</span></span></a>
-        <a class="chapter-card" href="#ch-17"><span class="cc-num">17</span><span><b>Тесты</b><span>5 случайных вопросов, варианты ответов перемешиваются.</span></span></a>
+        <a class="chapter-card" href="#ch-17"><span class="cc-num">17</span><span><b>Тесты</b><span>Быстрый режим на 5 вопросов или свой тест по темам.</span></span></a>
         <a class="chapter-card" href="#ch-18"><span class="cc-num">18</span><span><b>Стеки протоколов и Novell</b><span>IPX/SPX, форматы кадров Ethernet, кадр и процедуры LLC.</span></span></a>
+        <a class="chapter-card" href="#ch-19"><span class="cc-num">19</span><span><b>Лабораторные работы</b><span>Методички: сеть, Kerio, методы доступа, HTML, AnyDesk, Zabbix.</span></span></a>
       </div>
 
       <div class="part-divider"><span class="pd-num">Часть I</span><h2>Основы сетей</h2><span class="pd-line"></span></div>
@@ -2330,17 +2343,17 @@
         <header class="chapter-head">
           <div class="chapter-kicker"><span class="num">17</span> Проверка</div>
           <h1>Тесты</h1>
-          <p class="chapter-lead">Самопроверка: каждый запуск случайно выбирает 5 вопросов из банка, а варианты ответов перемешиваются. Проверьте, что теория усвоена.</p>
+          <p class="chapter-lead">Самопроверка: быстрый тест на 5 случайных вопросов или свой тест - с выбором тем, количества вопросов и доли открытых ответов. Варианты ответов перемешиваются.</p>
           <div class="chapter-meta">
-            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg> ≈ 5 минут</span>
-            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg> 5 случайных вопросов</span>
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg> ≈ 5-20 минут</span>
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg> 236 вопросов в банке</span>
             <button class="mark-btn" data-chapter="ch-17" type="button">Отметить изученным</button>
           </div>
         </header>
         <div class="chapter-body">
           <div class="callout tip">
             <span class="callout-title">Как это работает</span>
-            При каждом запуске выбираются <strong>5 случайных вопросов</strong> из банка, а варианты ответов (A, B, C, D) <strong>перемешиваются</strong>. После проверки видны правильные и неправильные ответы. Нажмите «Пройти ещё раз» - получите новую пятёрку вопросов.
+            <strong>Быстрый тест</strong> - 5 случайных вопросов из всего банка, как раньше. <strong>Свой тест</strong> - выберите темы (главы и лабораторные), количество вопросов, сколько из них будет открытых и как смешивать темы. После проверки видны правильные и неправильные ответы и ссылки на нужные разделы.
           </div>
           <div class="quiz" id="quizApp"></div>
           <div class="quiz-result" id="quizResult" hidden></div>
@@ -2371,31 +2384,31 @@
           </div>
 
           <h2>Стеки коммуникационных протоколов</h2>
-          <p><strong>Стек протоколов</strong> — это согласованный набор протоколов разных уровней, работающих совместно. В экзамене фигурируют несколько стандартных стеков, и важно не путать, к какому стеку что относится.</p>
+          <p><strong>Стек протоколов</strong> - это согласованный набор протоколов разных уровней, работающих совместно. В экзамене фигурируют несколько стандартных стеков, и важно не путать, к какому стеку что относится.</p>
           <div class="table-wrap">
             <table>
               <thead><tr><th>Стек</th><th>Другие названия / разработчик</th><th>Основные протоколы</th></tr></thead>
               <tbody>
                 <tr><td>TCP/IP</td><td>Стек Internet, стек DoD</td><td>TCP, IP, RIP, FTP, SNMP, OSPF, Ethernet</td></tr>
-                <tr><td>IPX/SPX</td><td>Разработчик — фирма Novell</td><td>IPX, SPX, SAP, NCP, NLSP, RIP</td></tr>
-                <tr><td>NetBIOS/SMB</td><td>Разработчики — Microsoft и IBM</td><td>NetBIOS, SMB</td></tr>
+                <tr><td>IPX/SPX</td><td>Разработчик - фирма Novell</td><td>IPX, SPX, SAP, NCP, NLSP, RIP</td></tr>
+                <tr><td>NetBIOS/SMB</td><td>Разработчики - Microsoft и IBM</td><td>NetBIOS, SMB</td></tr>
                 <tr><td>OSI</td><td>Эталонный стек ISO</td><td>X.400, X.500, FTAM, Ethernet</td></tr>
-                <tr><td>DECnet</td><td>Фирма DEC</td><td>—</td></tr>
+                <tr><td>DECnet</td><td>Фирма DEC</td><td>-</td></tr>
               </tbody>
             </table>
           </div>
           <p>Важно запомнить соответствия: <strong>стек TCP/IP называется также стеком Internet или стек DoD</strong>. <strong>Стек IPX/SPX разработан фирмой Novell</strong>. <strong>Стек NetBIOS/SMB разработан фирмами Microsoft и IBM</strong>.</p>
-          <p>Протоколы, которые относятся к стеку OSI: <strong>X.400</strong> (электронная почта), <strong>X.500</strong> (служба каталогов), <strong>FTAM</strong> (передача, доступ и управление файлами), а на канальном уровне — <strong>Ethernet</strong>.</p>
+          <p>Протоколы, которые относятся к стеку OSI: <strong>X.400</strong> (электронная почта), <strong>X.500</strong> (служба каталогов), <strong>FTAM</strong> (передача, доступ и управление файлами), а на канальном уровне - <strong>Ethernet</strong>.</p>
 
           <h2>Стек IPX/SPX фирмы Novell</h2>
-          <p><strong>Novell</strong> — компания, разработавшая стек протоколов IPX/SPX и сетевую операционную систему <strong>NetWare</strong>. Протоколы стека IPX/SPX работают на разных уровнях модели OSI.</p>
+          <p><strong>Novell</strong> - компания, разработавшая стек протоколов IPX/SPX и сетевую операционную систему <strong>NetWare</strong>. Протоколы стека IPX/SPX работают на разных уровнях модели OSI.</p>
           <div class="cards">
             <div class="card"><span class="tag">Сетевой уровень</span><h4>IPX</h4><p>Занимается адресацией, передачей пакетов и дейтограмм по маршрутам сети Novell. Выполняет три функции: задание адреса, установление маршрута по протоколам RIP и NLSP, рассылка дейтограмм.</p></div>
             <div class="card"><span class="tag">Транспортный уровень</span><h4>SPX</h4><p>Обеспечивает передачу сообщений с установлением соединения, корректную передачу пакетов и обработку ошибок. Используется, потому что IPX работает дейтограммным методом без обработки ошибок.</p></div>
-            <div class="card"><span class="tag">Сервисы</span><h4>SAP и NCP</h4><p>SAP — протокол объявления о сервере, позволяет устройствам обмениваться информацией о сетевых сервисах. NCP — обеспечивает взаимодействие сервера NetWare и персонального компьютера по схеме «клиент-сервер».</p></div>
-            <div class="card"><span class="tag">Маршрутизация</span><h4>NLSP и RIP IPX</h4><p>NLSP — новый протокол обмена маршрутной информацией, аналог протокола OSPF стека TCP/IP. RIP IPX — распространяет по сети информацию о сетях IPX и расстоянии до них каждые 60 секунд.</p></div>
+            <div class="card"><span class="tag">Сервисы</span><h4>SAP и NCP</h4><p>SAP - протокол объявления о сервере, позволяет устройствам обмениваться информацией о сетевых сервисах. NCP - обеспечивает взаимодействие сервера NetWare и персонального компьютера по схеме «клиент-сервер».</p></div>
+            <div class="card"><span class="tag">Маршрутизация</span><h4>NLSP и RIP IPX</h4><p>NLSP - новый протокол обмена маршрутной информацией, аналог протокола OSPF стека TCP/IP. RIP IPX - распространяет по сети информацию о сетях IPX и расстоянии до них каждые 60 секунд.</p></div>
           </div>
-          <p>На физическом и канальном уровнях стек IPX/SPX использует X.25 и Frame Relay, а также Ethernet, Token Ring и FDDI. Отличие протоколов IPX и IP в том, что они относятся к разным стекам: IPX — к стеку IPX/SPX, IP — к стеку TCP/IP.</p>
+          <p>На физическом и канальном уровнях стек IPX/SPX использует X.25 и Frame Relay, а также Ethernet, Token Ring и FDDI. Отличие протоколов IPX и IP в том, что они относятся к разным стекам: IPX - к стеку IPX/SPX, IP - к стеку TCP/IP.</p>
 
           <h2>Четыре формата кадров Ethernet</h2>
           <p>Существует четыре стандарта на формат кадров Ethernet. Некоторые из них имеют несколько названий, и это частая тема для придирок.</p>
@@ -2403,19 +2416,19 @@
             <table>
               <thead><tr><th>Формат</th><th>Синонимы</th><th>Особенность</th></tr></thead>
               <tbody>
-                <tr><td>Ethernet II</td><td>Ethernet DIX</td><td>Вместо поля длины — поле типа протокола (Type); не использует заголовки LLC</td></tr>
+                <tr><td>Ethernet II</td><td>Ethernet DIX</td><td>Вместо поля длины - поле типа протокола (Type); не использует заголовки LLC</td></tr>
                 <tr><td>802.3/LLC</td><td>802.3/802.2, Novell 802.2</td><td>Использует заголовки подуровня LLC</td></tr>
                 <tr><td>Raw 802.3</td><td>Novell 802.3</td><td>Не использует заголовки подуровня LLC</td></tr>
-                <tr><td>Ethernet SNAP</td><td>—</td><td>Содержит дополнительные поля: идентификатор организации и тип протокола</td></tr>
+                <tr><td>Ethernet SNAP</td><td>-</td><td>Содержит дополнительные поля: идентификатор организации и тип протокола</td></tr>
               </tbody>
             </table>
           </div>
           <p>Главные различия по полю данных и заголовкам:</p>
           <ul>
-            <li><strong>Raw 802.3 и 802.3/LLC:</strong> Raw 802.3 не использует заголовки LLC, а 802.3/LLC использует. Поле данных у Raw 802.3 — 46–1500 байт, у 802.3/LLC — 46–1497 байт, потому что 3 байта заняты заголовком LLC.</li>
-            <li><strong>Ethernet II (DIX) и 802.3/LLC:</strong> у Ethernet II на месте поля длины стоит поле типа протокола, и он не использует LLC; данные 46–1500 байт. У 802.3/LLC поле LLC есть, данные 46–1497 байт.</li>
-            <li><strong>Ethernet II (DIX) и SNAP:</strong> у SNAP есть поле идентификатора организации и поле типа, а у Ethernet II их нет; данные SNAP — 46–1492 байт (3 байта LLC + 5 байтов на идентификатор организации и тип).</li>
-            <li><strong>Novell 802.2 и Novell 802.3:</strong> кадр Novell 802.2 — это кадр 802.3/LLC, а кадр Novell 802.3 — это кадр Raw 802.3.</li>
+            <li><strong>Raw 802.3 и 802.3/LLC:</strong> Raw 802.3 не использует заголовки LLC, а 802.3/LLC использует. Поле данных у Raw 802.3 - 46-1500 байт, у 802.3/LLC - 46-1497 байт, потому что 3 байта заняты заголовком LLC.</li>
+            <li><strong>Ethernet II (DIX) и 802.3/LLC:</strong> у Ethernet II на месте поля длины стоит поле типа протокола, и он не использует LLC; данные 46-1500 байт. У 802.3/LLC поле LLC есть, данные 46-1497 байт.</li>
+            <li><strong>Ethernet II (DIX) и SNAP:</strong> у SNAP есть поле идентификатора организации и поле типа, а у Ethernet II их нет; данные SNAP - 46-1492 байт (3 байта LLC + 5 байтов на идентификатор организации и тип).</li>
+            <li><strong>Novell 802.2 и Novell 802.3:</strong> кадр Novell 802.2 - это кадр 802.3/LLC, а кадр Novell 802.3 - это кадр Raw 802.3.</li>
           </ul>
 
           <h2>Кадр уровня LLC</h2>
@@ -2434,7 +2447,7 @@
             </table>
           </div>
           <p>Поля DSAP и SSAP нужны, чтобы узел-приёмник понимал, какой протокол верхнего уровня вложил свой пакет в поле данных, и передал извлечённый пакет нужному протоколу.</p>
-          <p>Существует три типа кадров уровня LLC: <strong>информационные</strong> — для передачи данных в процедурах с установлением соединения, обязательно содержат поле данных; <strong>управляющие</strong> — для передачи команд и ответов; <strong>ненумерованные</strong> — для установления и разъединения соединения и информирования об ошибках.</p>
+          <p>Существует три типа кадров уровня LLC: <strong>информационные</strong> - для передачи данных в процедурах с установлением соединения, обязательно содержат поле данных; <strong>управляющие</strong> - для передачи команд и ответов; <strong>ненумерованные</strong> - для установления и разъединения соединения и информирования об ошибках.</p>
 
           <h2>Процедуры уровня LLC</h2>
           <p>Уровень LLC предоставляет верхним уровням три типа процедур:</p>
@@ -2452,27 +2465,152 @@
           <h2>Заголовок MAC-подуровня</h2>
           <p>Стандарт 802.3 определяет восемь полей заголовка MAC-подуровня.</p>
           <ol>
-            <li><strong>Поле преамбулы</strong> — 7 байт синхронизирующих данных (каждый байт 10101010), даёт время схемам прийти в синхронизм.</li>
-            <li><strong>Начальный ограничитель</strong> — 1 байт, значение 10101011, указание на предстоящий приём кадра.</li>
-            <li><strong>Адрес назначения</strong> — MAC-адрес станции-приёмника (2 или 6 байт). Первый бит указывает, индивидуальный это адрес (0) или групповой (1); при широковещательной передаче все биты равны единице.</li>
-            <li><strong>Адрес источника</strong> — MAC-адрес станции-источника (2 или 6 байт). Первый бит всегда 0.</li>
-            <li><strong>Поле длины</strong> — 2 байта, определяет длину поля данных.</li>
-            <li><strong>Поле данных</strong> — от 0 до 1500 байт.</li>
-            <li><strong>Поле заполнения</strong> — добавляется, если данных меньше 46 байт, чтобы обеспечить минимальную длину 46 байт; при большей длине не используется.</li>
-            <li><strong>Поле контрольной суммы</strong> — 4 байта, вычисляется по алгоритму CRC-32.</li>
+            <li><strong>Поле преамбулы</strong> - 7 байт синхронизирующих данных (каждый байт 10101010), даёт время схемам прийти в синхронизм.</li>
+            <li><strong>Начальный ограничитель</strong> - 1 байт, значение 10101011, указание на предстоящий приём кадра.</li>
+            <li><strong>Адрес назначения</strong> - MAC-адрес станции-приёмника (2 или 6 байт). Первый бит указывает, индивидуальный это адрес (0) или групповой (1); при широковещательной передаче все биты равны единице.</li>
+            <li><strong>Адрес источника</strong> - MAC-адрес станции-источника (2 или 6 байт). Первый бит всегда 0.</li>
+            <li><strong>Поле длины</strong> - 2 байта, определяет длину поля данных.</li>
+            <li><strong>Поле данных</strong> - от 0 до 1500 байт.</li>
+            <li><strong>Поле заполнения</strong> - добавляется, если данных меньше 46 байт, чтобы обеспечить минимальную длину 46 байт; при большей длине не используется.</li>
+            <li><strong>Поле контрольной суммы</strong> - 4 байта, вычисляется по алгоритму CRC-32.</li>
           </ol>
 
           <div class="callout exam">
             <span class="callout-title">Что чаще всего спрашивают</span>
-            «Кто разработчик стека IPX/SPX» — фирма Novell. «Как называется стек TCP/IP иначе» — Internet или DoD. «Кадр Novell 802.2 это что» — 802.3/LLC, а «Novell 802.3» — Raw 802.3. «Сколько полей в заголовке MAC» — восемь. «Какие процедуры LLC бывают» — LLC1, LLC2, LLC3.
+            «Кто разработчик стека IPX/SPX» - фирма Novell. «Как называется стек TCP/IP иначе» - Internet или DoD. «Кадр Novell 802.2 это что» - 802.3/LLC, а «Novell 802.3» - Raw 802.3. «Сколько полей в заголовке MAC» - восемь. «Какие процедуры LLC бывают» - LLC1, LLC2, LLC3.
           </div>
         </div>
         <nav class="chapter-nav">
           <a href="#ch-17"><small>Назад</small><b>Тесты</b></a>
-          <a class="next" href="#start"><small>В начало</small><b>Карта курса</b></a>
+          <a class="next" href="#ch-19"><small>Далее</small><b>Лабораторные работы</b></a>
         </nav>
       </section>
 
+      <div class="part-divider"><span class="pd-num">Часть VII</span><h2>Лабораторные работы</h2><span class="pd-line"></span></div>
+
+      <section class="chapter" id="ch-19" data-chapter="ch-19" data-title="Лабораторные работы">
+        <header class="chapter-head">
+          <div class="chapter-kicker"><span class="num">19</span> Часть VII · Практика</div>
+          <h1>Лабораторные работы</h1>
+          <p class="chapter-lead">Краткий конспект по методичкам: построение и настройка сети, защита через Kerio Control, методы доступа, создание web-страниц, удалённое управление AnyDesk и мониторинг Zabbix.</p>
+          <div class="chapter-meta">
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg> ≈ 20 минут</span>
+            <span class="meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg> 6 работ</span>
+            <button class="mark-btn" data-chapter="ch-19" type="button">Отметить изученным</button>
+          </div>
+        </header>
+        <div class="chapter-body">
+          <div class="callout tip">
+            <span class="callout-title">Зачем этот раздел</span>
+            Лабораторные дополняют лекции практикой. В тестах по этим темам есть отдельные вопросы - их можно выбрать в «Своём тесте», сгруппировав только лабораторные работы.
+          </div>
+
+          <h2 id="lab-2">ЛР 2. Построение и настройка локальной сети</h2>
+          <p>Сеть состоит из сетевых адаптеров и кабельной системы, коммуникационного оборудования (концентраторы, коммутаторы, мосты, маршрутизаторы), сетевой операционной системы, компьютеров и периферии. Сетевой адаптер бывает <strong>встроенным</strong> (в материнской плате), <strong>внутренним</strong> (в слоте PCI) и <strong>внешним</strong> (например, USB).</p>
+          <p>Монтаж кабельной системы идёт по этапам: план с розетками и кабельным узлом, протяжка кабеля, установка розеток, разделка на патч-панели, тестирование, подключение компьютеров. Все кабели удобно сводить в одну аппаратную - такая схема называется <strong>локализованной магистралью (collapsed backbone)</strong>.</p>
+          <div class="cards">
+            <div class="card"><span class="tag">Кабель</span><h4>Витая пара</h4><p>Для 10 Мбит/с - UTP категорий 3 и 5, для 100 Мбит/с - только 5 и 5e. STP применяют при сильных электромагнитных помехах. Патч-корд - отрезок витой пары с обжатыми разъёмами RJ-45 (8 контактов).</p></div>
+            <div class="card"><span class="tag">Обжим</span><h4>568A, 568B, cross-over</h4><p>Компьютер - коммутатор: прямая схема 568A или 568B. Компьютер - компьютер: перекрёстный (cross-over) кабель. Современные порты AutoMDI/MDIX определяют тип сами.</p></div>
+            <div class="card"><span class="tag">Настройка ОС</span><h4>Имя, IP, доступ</h4><p>Имя компьютера - до 15 символов, без пробелов; рабочая группа задаётся отдельно. В лабораторной: IP 192.168.4.x, маска 255.255.0.0, клиент и служба доступа к файлам и принтерам Microsoft, протокол TCP/IP.</p></div>
+            <div class="card"><span class="tag">Автоконфигурация</span><h4>DHCP</h4><p>Клиент посылает Discover, сервер отвечает Offer, клиент отправляет Request, сервер подтверждает Acknowledge. Адрес выдаётся в аренду. DHCP-сервер - UDP 67, клиент - UDP 68.</p></div>
+          </div>
+          <p><strong>Оптоволокно:</strong> одномодовое (SMF) имеет сердцевину 8-10 мкм и применяется на больших расстояниях, многомодовое (MMF) - около 50-62,5 мкм и удобнее для монтажа внутри зданий. Основные параметры волокна - затухание (дБ/км) и дисперсия. Разъёмы - ST (байонет) и SC (push-pull).</p>
+
+          <h2 id="lab-3">ЛР 3. Защита информации: Kerio Control / WinRoute Firewall</h2>
+          <p><strong>Межсетевой экран (firewall, брандмауэр)</strong> фильтрует входящий и исходящий трафик по правилам: защищает внутреннюю сеть, ограничивает доступ наружу и поддерживает преобразование адресов NAT. Публичные IP-адреса распределяет <strong>IANA</strong>, приватные используются внутри ЛВС и наружу не выходят.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Приватный диапазон</th><th>Класс</th></tr></thead>
+              <tbody>
+                <tr><td>10.0.0.0 - 10.255.255.255</td><td>A</td></tr>
+                <tr><td>172.16.0.0 - 172.31.255.255</td><td>B</td></tr>
+                <tr><td>192.168.0.0 - 192.168.255.255</td><td>C</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Типы NAT:</strong> статический (один внутренний адрес постоянно закреплён за одним внешним), динамический (внешний адрес выбирается из пула) и many-to-one, он же NAT Overload, PAT, IP Masquerading - много внутренних адресов выходят через один внешний. NAT64 позволяет внутренней сети IPv6 выходить в IPv4.</p>
+          <p><strong>Угрозы:</strong> почтовые бомбардировки, подбор пароля, социальная инженерия, вирусы, черви и троянские кони, сетевая разведка, сниффинг пакетов (карта в режиме promiscuous), IP-спуфинг, SYN-затопление и другие DoS-атаки. Защита - сложные пароли, многофакторная аутентификация, шифрование (IPsec, SSH, SSL), анти-снифферы, коммутаторы вместо концентраторов.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Служба Kerio WinRoute</th><th>Порт</th></tr></thead>
+              <tbody>
+                <tr><td>DNS-форвардер</td><td>53/UDP</td></tr>
+                <tr><td>DHCP-сервер</td><td>67/UDP</td></tr>
+                <tr><td>HTTP-прокси</td><td>3128/TCP</td></tr>
+                <tr><td>Веб-администрирование</td><td>4080/TCP</td></tr>
+                <tr><td>Защищённое веб-администрирование</td><td>4081/TCP</td></tr>
+                <tr><td>Администраторский терминал</td><td>44333/TCP+UDP</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Kerio WinRoute состоит из брандмауэра (ядро, работает как служба), монитора (значок в области задач) и администраторского терминала.</p>
+
+          <h2 id="lab-6">ЛР 6. Методы доступа</h2>
+          <p><strong>Метод доступа</strong> - способ определить, какая станция следующей передаёт данные. Реализуется на <strong>канальном уровне</strong> OSI. Есть два способа: <strong>управляемый</strong> (опрос и маркерный доступ) и <strong>случайный</strong> (ALOHA, CSMA/CD, CSMA/CA).</p>
+          <div class="cards">
+            <div class="card"><span class="tag">Управляемый</span><h4>Опрос</h4><p>Центральное устройство по очереди опрашивает станции и даёт разрешение одной из них. Типичная топология - звезда. Разновидность - Demand Priority, где учитываются приоритеты данных.</p></div>
+            <div class="card"><span class="tag">Управляемый</span><h4>Маркерный доступ</h4><p>Станция передаёт только после получения специального кадра - маркера. После передачи маркер идёт дальше. При раннем освобождении маркер передаётся сразу после последнего бита данных, не дожидаясь возврата.</p></div>
+            <div class="card"><span class="tag">Случайный</span><h4>ALOHA</h4><p>Станция передаёт в любой момент. Чистая ALOHA использует канал максимум на 18 %, синхронная (slotted) - на 36 %, потому что передача начинается только в начале интервала.</p></div>
+            <div class="card"><span class="tag">Случайный</span><h4>CSMA/CD и CSMA/CA</h4><p>CSMA/CD слушает несущую, передаёт при свободе, обнаруживает коллизию и повторяет попытку. Используется в Ethernet. CSMA/CA предотвращает коллизии до передачи и применяется в Wi-Fi.</p></div>
+          </div>
+          <p>В CSMA/CD после коллизии станция посылает <strong>jam-последовательность 32 бита</strong>, ждёт случайное время до 52,4 мс и делает не более <strong>16 попыток</strong>. Технологическая пауза после чужой передачи - 9,6 мкс. Топология - общая шина или звезда.</p>
+
+          <h2 id="lab-7">ЛР 7. Создание web-страниц (HTML)</h2>
+          <p><strong>HTML</strong> (Hypertext Markup Language) - язык разметки гипертекста. Документ состоит из заголовка <code>&lt;head&gt;</code> и тела <code>&lt;body&gt;</code>, внутри <code>&lt;html&gt;</code>. Заголовок вкладки задаёт <code>&lt;title&gt;</code>. Теги бывают парные и непарные; главное правило - открытый первым тег закрывается последним.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Задача</th><th>Теги</th></tr></thead>
+              <tbody>
+                <tr><td>Абзац, заголовки</td><td><code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code> - <code>&lt;h6&gt;</code></td></tr>
+                <tr><td>Выделение текста</td><td><code>&lt;b&gt;</code>, <code>&lt;u&gt;</code>, <code>&lt;i&gt;</code></td></tr>
+                <tr><td>Перенос и линия</td><td><code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code> (непарные)</td></tr>
+                <tr><td>Списки</td><td><code>&lt;ul&gt;</code> - маркированный, <code>&lt;ol&gt;</code> - нумерованный, <code>&lt;li&gt;</code> - элемент</td></tr>
+                <tr><td>Ссылка и картинка</td><td><code>&lt;a href="..."&gt;</code>, <code>&lt;img src="..." alt="..."&gt;</code></td></tr>
+                <tr><td>Таблица</td><td><code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;td&gt;</code></td></tr>
+                <tr><td>Фреймы</td><td><code>&lt;frameset&gt;</code>, <code>&lt;frame&gt;</code>, <code>&lt;iframe&gt;</code></td></tr>
+                <tr><td>Форма</td><td><code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Поле пароля задаётся как <code>&lt;input type="password"&gt;</code>, альтернативный текст картинки - атрибут <code>alt</code>. Web-страницы отдаются по HTTP (порт 80), защищённые - по HTTPS (порт 443).</p>
+
+          <h2 id="lab-8">ЛР 8. Удалённое управление компьютером (AnyDesk)</h2>
+          <p><strong>Удалённый доступ</strong> - подключение к компьютеру, сети или коммуникационному устройству через сеть с другого устройства. Приложение должно передавать изображение экрана, команды пользователя и, желательно, поддерживать обмен файлами. Главное условие - доступ обоих устройств в сеть.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Технология</th><th>Особенность</th><th>Порт</th></tr></thead>
+              <tbody>
+                <tr><td>RDP</td><td>Графический удалённый рабочий стол Windows</td><td>3389/TCP (и UDP)</td></tr>
+                <tr><td>SSH</td><td>Зашифрованный терминал, чаще для Linux</td><td>22/TCP</td></tr>
+                <tr><td>Telnet</td><td>Терминал без шифрования, устарел</td><td>23/TCP</td></tr>
+                <tr><td>VNC</td><td>Совместное использование графического экрана</td><td>-</td></tr>
+                <tr><td>IPMI, iDRAC, iLO</td><td>Управление сервером на уровне железа, независимо от ОС</td><td>-</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Wake-on-LAN</strong> позволяет удалённо включить выключенный компьютер специальным сетевым пакетом; нужна поддержка сетевого адаптера и материнской платы (ACPI). AnyDesk использует уникальный ID из <strong>9 цифр</strong>, сначала пытается прямое P2P-соединение, а при NAT и firewall - STUN, TURN, ICE и relay-серверы. Для безопасности нужны многофакторная аутентификация, VPN, сложные пароли и закрытый наружу RDP.</p>
+          <p>Современные подходы - <strong>Zero Trust</strong> (доступ только после подтверждения личности), <strong>Tailscale</strong> (P2P VPN на WireGuard) и <strong>Cloudflare Tunnel</strong>. Варианты организации - серверный (свой сервер удалённого доступа) и облачный <strong>DaaS/VDI</strong> (готовый рабочий стол в облаке).</p>
+
+          <h2 id="lab-9">ЛР 9. Мониторинг сети Zabbix</h2>
+          <p><strong>Zabbix</strong> - решение для распределённого мониторинга с открытым кодом, распространяется по лицензии <strong>AGPL-3.0</strong>. Компоненты: Zabbix server (центральный), база данных, веб-интерфейс на PHP, необязательный proxy и агенты. Классический агент написан на C, Zabbix agent 2 - на Go.</p>
+          <div class="cards">
+            <div class="card"><span class="tag">Сбор данных</span><h4>Хост и элемент данных</h4><p>Сначала создаётся узел сети (хост), затем элемент данных - одна метрика. Без элемента данных мониторинг хоста не ведётся.</p></div>
+            <div class="card"><span class="tag">Реакция</span><h4>Триггер и действие</h4><p>Триггер содержит выражение с порогом и переходит в состояние проблемы. Действие отправляет уведомление или выполняет команду.</p></div>
+            <div class="card"><span class="tag">Автоматизация</span><h4>Шаблоны</h4><p>Шаблон - набор элементов данных и триггеров. При применении к хосту он наследует всё содержимое. Примеры: Linux by Zabbix agent, Windows by Zabbix agent, Apache by Zabbix agent.</p></div>
+            <div class="card"><span class="tag">Доступ</span><h4>Порты и вход</h4><p>Zabbix-сервер - 10051, агент - 10050. Веб-интерфейс открывается по http://localhost/zabbix, логин по умолчанию Admin, пароль zabbix. Поддерживаются SNMP, IPMI, JMX, VMware.</p></div>
+          </div>
+          <p>Цепочка настройки: <strong>хост → элемент данных → триггер → действие</strong>. В примере установки используется PostgreSQL; для мониторинга веб-сервера подключается шаблон Apache by Zabbix agent, для графиков создаются элементы данных и графики.</p>
+
+          <div class="callout exam">
+            <span class="callout-title">Что чаще всего спрашивают по лабораторным</span>
+            Порядок DHCP (Discover - Offer - Request - Acknowledge), приватные диапазоны и типы NAT, порты Kerio (3128, 4080, 4081, 44333), два способа доступа и разницу CSMA/CD и CSMA/CA, порты RDP 3389 и SSH 22, ID AnyDesk из 9 цифр, порты Zabbix 10051 и 10050, цепочку хост - элемент - триггер - действие.
+          </div>
+        </div>
+        <nav class="chapter-nav">
+          <a href="#ch-18"><small>Назад</small><b>Стеки протоколов, Novell и форматы кадров</b></a>
+          <a class="next" href="#ch-17"><small>Проверить себя</small><b>Тесты</b></a>
+        </nav>
+      </section>
 
     </main>
   </div>
@@ -2486,6 +2624,7 @@
         <a href="#ch-16">Вопросы к экзамену</a>
         <a href="#ch-17">Тесты</a>
         <a href="#ch-18">Стеки протоколов</a>
+        <a href="#ch-19">Лабораторные</a>
         <a href="#" data-search-open>Поиск</a>
       </div>
     </div>
@@ -2511,6 +2650,6 @@
   </div>
 
   <script src="assets/js/app.js?v=12"></script>
-  <script src="assets/js/quiz.js?v=4"></script>
+  <script src="assets/js/quiz.js?v=6"></script>
 </body>
 </html>

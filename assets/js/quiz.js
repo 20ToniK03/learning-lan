@@ -1,5 +1,5 @@
 /* ============================================================
-   Локальные сети - тест (5 случайных вопросов)
+   Локальные сети - тесты: быстрый на 5 вопросов и свой по темам
    ============================================================ */
 (function () {
   'use strict';
@@ -133,7 +133,7 @@
     { q: 'Какой тип экранированной витой пары применяется чаще всего?', o: ['Type 1', 'Type 9', 'Type 5', 'Type 7'], a: 0 },
     { q: 'Какие гибриды витой пары существуют?', o: ['FUTP, UFTP, FFTP, SFTP', 'UTP, STP, FTP, RJ-45', 'SMF, MMF, UTP, FTP', 'RG-8, RG-58, ST, SC'], a: 0 },
     { q: 'Какое оптоволокно используют внутри зданий?', o: ['Многомодовое', 'Одномодовое', 'Твинаксиальное', 'Коаксиальное'], a: 0 },
-    { q: 'Какой диаметр у многомодового оптоволокна?', o: ['50–62,5 мкм', '8–10 мкм', '100 мкм', '1 мм'], a: 0 },
+    { q: 'Какой диаметр у многомодового оптоволокна?', o: ['50-62,5 мкм', '8-10 мкм', '100 мкм', '1 мм'], a: 0 },
     { q: 'Какой кабель используется в сетях кабельного телевидения?', o: ['Коаксиальный', 'Витая пара', 'Оптоволоконный', 'Твинаксиальный'], a: 0 },
     { q: 'Какой интерфейс у толстого коаксиального кабеля?', o: ['RG-8, RG-22', 'RG-58, RG-59', 'RJ-45', 'SC, ST'], a: 0 },
 
@@ -156,7 +156,116 @@
     { type: 'open', q: 'Сколько байт в начальном ограничителе кадра? Введите число.', a: ['1', 'один'] },
     { type: 'open', q: 'Сколько байт в поле длины MAC-заголовка? Введите число.', a: ['2', 'два'] },
     { type: 'open', q: 'Сколько байт в поле контрольной суммы кадра? Введите число.', a: ['4', 'четыре'] },
-    { q: 'Какой алгоритм вычисляет контрольную сумму кадра?', o: ['CRC-32', 'MD5', 'SHA-1', 'Base64'], a: 0 }
+    { q: 'Какой алгоритм вычисляет контрольную сумму кадра?', o: ['CRC-32', 'MD5', 'SHA-1', 'Base64'], a: 0 },
+
+    // ==================== ЛАБОРАТОРНЫЕ РАБОТЫ ====================
+    // --- ЛР 2. Построение и настройка локальной сети ---
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Максимальная длина имени компьютера в сети, символов? Введите число.', a: ['15', 'пятнадцать'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Какая маска подсети задаётся при IP-адресе 192.168.4.x в лабораторной работе?', a: ['255.255.0.0', '25525500'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Сколько контактов у разъёма RJ-45? Введите число.', a: ['8', 'восемь'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Какой кабель нужен для соединения двух компьютеров напрямую?', o: ['Cross-over (перекрёстный)', 'Прямой патч-корд', 'Коаксиальный', 'Консольный'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Какая схема обжима чаще применяется для соединения компьютер - коммутатор?', o: ['568B', '568A', '568C', 'Только cross-over'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Что такое патч-корд?', o: ['Отрезок витой пары с обжатыми RJ-45 на концах', 'Кабель питания', 'Оптический коннектор', 'Сетевой фильтр'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Какой протокол автоматически раздаёт IP-адреса?', o: ['DHCP', 'DNS', 'ARP', 'ICMP'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'В каком порядке идут сообщения DHCP?', o: ['Discover - Offer - Request - Acknowledge', 'Offer - Discover - Request - Acknowledge', 'Request - Offer - Discover - Acknowledge', 'Discover - Request - Offer - Acknowledge'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Какой UDP-порт использует DHCP-сервер? Введите число.', a: ['67'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Какой UDP-порт использует DHCP-клиент? Введите число.', a: ['68'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Какое оптоволокно имеет сердцевину 8-10 мкм?', o: ['Одномодовое', 'Многомодовое', 'Пластиковое', 'Коаксиальное'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', type: 'open', q: 'Максимальная длина сегмента UTP в Ethernet, метров? Введите число.', a: ['100', 'сто'] },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Как называется кабельная система, где все кабели сходятся в одну аппаратную?', o: ['Локализованная магистраль (collapsed backbone)', 'Общая шина', 'Кольцо', 'Полносвязная'], a: 0 },
+    { ch: 'lab-2', t: 'ЛР 2 · Построение и настройка сети', q: 'Каким инструментом обжимают витую пару?', o: ['Кримпер', 'Патч-панель', 'Рефлектометр', 'Мультиметр'], a: 0 },
+
+    // --- ЛР 3. Защита информации, Kerio Control / WinRoute Firewall ---
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', type: 'open', q: 'Сколько приватных диапазонов IP-адресов выделено? Введите число.', a: ['3', 'три'] },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какой диапазон относится к приватным адресам?', o: ['192.168.0.0 - 192.168.255.255', '8.8.8.0 - 8.8.8.255', '1.1.1.0 - 1.1.1.255', '224.0.0.0 - 239.255.255.255'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какой тип NAT позволяет многим внутренним адресам выходить через один внешний?', o: ['Many-to-One (PAT)', 'Статический', 'Динамический', 'NAT64'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какой тип NAT закрепляет один внутренний адрес за одним внешним постоянно?', o: ['Статический', 'Динамический', 'PAT', 'NAT64'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', type: 'open', q: 'Какой порт по умолчанию использует HTTP-прокси Kerio WinRoute? Введите число.', a: ['3128'] },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', type: 'open', q: 'Какой порт использует веб-администрирование Kerio WinRoute? Введите число.', a: ['4080'] },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', type: 'open', q: 'Какой порт использует защищённое веб-администрирование Kerio? Введите число.', a: ['4081'] },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', type: 'open', q: 'Какой порт использует администраторский терминал Kerio (TCP+UDP)? Введите число.', a: ['44333'] },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Что делает межсетевой экран (firewall)?', o: ['Фильтрует входящий и исходящий трафик по правилам', 'Ускоряет процессор', 'Раздаёт IP-адреса', 'Хранит файлы'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какой режим сетевой карты нужен снифферу?', o: ['Promiscuous mode', 'Duplex mode', 'Sleep mode', 'Bridge mode'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Как называется атака с подделкой IP-адреса отправителя?', o: ['IP-спуфинг', 'Сниффинг', 'Флуд', 'Фишинг'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Что такое социальная инженерия?', o: ['Психологический обман пользователя для получения доступа', 'Взлом шифра', 'Перебор паролей', 'Сканирование портов'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какая организация распределяет публичные IP-адреса?', o: ['IANA', 'IEEE', 'ISO', 'W3C'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Что означает NAT64?', o: ['Выход в IPv4 из внутренней сети IPv6', '64-битный NAT', '64 порта', '64 правила'], a: 0 },
+    { ch: 'lab-3', t: 'ЛР 3 · Kerio и защита сети', q: 'Какой тип NAT использует пул внешних адресов, выбирая свободный?', o: ['Динамический', 'Статический', 'PAT', 'NAT64'], a: 0 },
+
+    // --- ЛР 6. Методы доступа ---
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'На каком уровне OSI реализуется метод доступа?', o: ['Канальном', 'Физическом', 'Сетевом', 'Прикладном'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какие два способа организации доступа существуют?', o: ['Управляемый и случайный', 'Проводной и беспроводной', 'Синхронный и асинхронный', 'Полный и половинный'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какой метод доступа использует центральное устройство, последовательно опрашивающее станции?', o: ['Опрос', 'Маркерный доступ', 'CSMA/CD', 'ALOHA'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Что такое маркер?', o: ['Специальный кадр, дающий право передачи', 'Служебный пакет ошибок', 'MAC-адрес', 'IP-адрес'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'В чём суть раннего освобождения маркера?', o: ['Станция передаёт маркер сразу после последнего бита данных, не дожидаясь возврата', 'Маркер уничтожается', 'Маркер передаётся только раз в сутки', 'Станция ждёт возврата данных'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какой метод доступа учитывает приоритеты передаваемых данных?', o: ['Demand Priority', 'CSMA/CD', 'Чистая ALOHA', 'Маркерный'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Максимальная производительность чистой ALOHA, процентов? Введите число.', a: ['18', '18%'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Максимальная производительность синхронной ALOHA, процентов? Введите число.', a: ['36', '36%'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какой метод доступа используется в Ethernet?', o: ['CSMA/CD', 'CSMA/CA', 'Маркерный', 'Demand Priority'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какой метод доступа используется в Wi-Fi?', o: ['CSMA/CA', 'CSMA/CD', 'Маркерный', 'Опрос'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Сколько бит в jam-последовательности? Введите число.', a: ['32', 'тридцатьдва'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Сколько попыток передачи делает станция в CSMA/CD до отказа? Введите число.', a: ['16', 'шестнадцать'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Технологическая пауза после чужой передачи в CSMA/CD, мкс? Введите число.', a: ['9,6', '9.6', '96'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', type: 'open', q: 'Максимальный случайный интервал отсрочки в CSMA/CD, мс? Введите число.', a: ['52,4', '52.4', '524'] },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какая топология типична для маркерного доступа?', o: ['Кольцо', 'Общая шина', 'Звезда', 'Полносвязная'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Какая топология используется при методе опроса?', o: ['Звезда', 'Кольцо', 'Общая шина', 'Дерево'], a: 0 },
+    { ch: 'lab-6', t: 'ЛР 6 · Методы доступа', q: 'Чем CSMA/CA отличается от CSMA/CD?', o: ['Предотвращает коллизии до передачи, а не обнаруживает после', 'Работает только по кабелю', 'Не использует несущую', 'Требует маркер'], a: 0 },
+
+    // --- ЛР 7. Создание web-страниц (HTML) ---
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', type: 'open', q: 'Как расшифровывается HTML?', a: ['hypertextmarkuplanguage', 'языкразметкигипертекста', 'html'] },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег задаёт заголовок вкладки браузера?', o: ['<title>', '<head>', '<h1>', '<body>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт гиперссылку?', o: ['<a href="...">', '<link src="...">', '<img src="...">', '<p href="...">'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег вставляет изображение?', o: ['<img src="...">', '<image href="...">', '<pic>', '<a img>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег задаёт самый крупный из шести заголовков?', o: ['<h1>', '<h6>', '<h0>', '<head>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт маркированный список?', o: ['<ul>', '<ol>', '<li>', '<dl>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт нумерованный список?', o: ['<ol>', '<ul>', '<li>', '<table>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт перенос строки?', o: ['<br>', '<p>', '<hr>', '<lb>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег рисует горизонтальную линию?', o: ['<hr>', '<line>', '<br>', '<border>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт таблицу?', o: ['<table>', '<tab>', '<grid>', '<tr>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт фрейм внутри страницы?', o: ['<iframe>', '<frame>', '<frameset>', '<div>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой атрибут задаёт альтернативный текст изображения?', o: ['alt', 'title', 'src', 'href'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какой тег создаёт форму?', o: ['<form>', '<input>', '<fieldset>', '<body>'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', q: 'Какое значение type у поля ввода пароля?', o: ['password', 'text', 'secret', 'pass'], a: 0 },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', type: 'open', q: 'Какой порт по умолчанию у HTTP? Введите число.', a: ['80'] },
+    { ch: 'lab-7', t: 'ЛР 7 · Web-страницы и HTML', type: 'open', q: 'Какой порт по умолчанию у HTTPS? Введите число.', a: ['443'] },
+
+    // --- ЛР 8. Удалённое управление компьютером ---
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что такое удалённый доступ?', o: ['Подключение к устройству или данным через сеть с другого устройства', 'Работа за компьютером без сети', 'Резервное копирование', 'Локальный вход'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какой порт по умолчанию использует RDP?', o: ['3389', '22', '23', '80'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', type: 'open', q: 'Какой порт по умолчанию у SSH? Введите число.', a: ['22'] },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', type: 'open', q: 'Какой порт по умолчанию у Telnet? Введите число.', a: ['23'] },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какой протокол шифрует команды и используется для удалённого управления Linux?', o: ['SSH', 'Telnet', 'RDP', 'VNC'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что позволяет Wake-on-LAN?', o: ['Удалённо включить выключенный компьютер', 'Удалённо выключить монитор', 'Ускорить загрузку', 'Сменить IP-адрес'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', type: 'open', q: 'Сколько цифр в ID AnyDesk? Введите число.', a: ['9', 'девять'] },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что использует AnyDesk, если прямое соединение невозможно?', o: ['STUN/TURN и relay-серверы', 'DNS и DHCP', 'SMTP и POP3', 'ARP и ICMP'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что такое STUN?', o: ['Протокол определения внешнего IP и порта за NAT', 'Служба имён', 'Протокол почты', 'Метод сжатия'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какой интерфейс управляет сервером независимо от операционной системы?', o: ['IPMI', 'RDP', 'SSH', 'VNC'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какой контроллер удалённого управления есть у серверов Dell?', o: ['iDRAC', 'iLO', 'IPMI', 'AnyDesk'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какой контроллер удалённого управления есть у серверов HPE?', o: ['iLO', 'iDRAC', 'IPMI', 'RDP'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что такое Zero Trust?', o: ['Доступ только после подтверждения личности, без доверия по умолчанию', 'Отсутствие паролей', 'Полный доступ всем', 'Работа без сети'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какое решение является P2P VPN на основе WireGuard?', o: ['Tailscale', 'Cloudflare Tunnel', 'AnyDesk', 'Zabbix'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Что такое DaaS/VDI?', o: ['Удалённый рабочий стол в облаке', 'Локальная сеть', 'Протокол маршрутизации', 'Тип кабеля'], a: 0 },
+    { ch: 'lab-8', t: 'ЛР 8 · Удалённое управление', q: 'Какая рекомендация по безопасности удалённого доступа верна?', o: ['Многофакторная аутентификация', 'Один простой пароль для всех', 'Открытый RDP в интернет', 'Отключить обновления'], a: 0 },
+
+    // --- ЛР 9. Мониторинг сети Zabbix ---
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'По какой лицензии распространяется Zabbix?', o: ['AGPL-3.0', 'MIT', 'GPL-2.0', 'Проприетарная'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'На каком языке написан веб-интерфейс Zabbix?', o: ['PHP', 'Python', 'Java', 'C#'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какой компонент Zabbix является центральным?', o: ['Zabbix server', 'Zabbix agent', 'Zabbix proxy', 'Веб-интерфейс'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Что такое элемент данных (item) в Zabbix?', o: ['Метрика, которую собирают с узла', 'Правило фильтрации', 'Пользователь', 'График'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Что такое триггер в Zabbix?', o: ['Выражение, которое оценивает данные и переходит в состояние проблемы', 'Сетевое устройство', 'Шаблон', 'Агент'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Что такое шаблон в Zabbix?', o: ['Набор элементов данных и триггеров, применяемый к хостам', 'График', 'Узел сети', 'Пользователь'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', type: 'open', q: 'Какой порт по умолчанию у Zabbix-сервера? Введите число.', a: ['10051'] },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', type: 'open', q: 'Какой порт по умолчанию у Zabbix-агента? Введите число.', a: ['10050'] },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какой протокол Zabbix поддерживает для мониторинга сетевых устройств?', o: ['SNMP', 'SMTP', 'FTP', 'DHCP'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какой логин по умолчанию у веб-интерфейса Zabbix?', o: ['Admin', 'admin', 'root', 'zabbix'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какой пароль по умолчанию у веб-интерфейса Zabbix?', o: ['zabbix', 'Admin', 'password', '12345'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'На каком языке написан классический Zabbix agent?', o: ['C', 'Go', 'PHP', 'Python'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'На каком языке написан Zabbix agent 2?', o: ['Go', 'C', 'PHP', 'Java'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Что создаётся первым при настройке мониторинга в Zabbix?', o: ['Хост', 'Элемент данных', 'Триггер', 'Действие'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какой шаблон используется для мониторинга веб-сервера Apache?', o: ['Apache by Zabbix agent', 'Linux by Zabbix agent', 'Windows by Zabbix agent', 'SNMP Generic'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Какая СУБД используется в примере установки Zabbix?', o: ['PostgreSQL', 'MySQL', 'Oracle', 'SQLite'], a: 0 },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', type: 'open', q: 'Какой порт по умолчанию у веб-интерфейса Zabbix (HTTP)? Введите число.', a: ['80'] },
+    { ch: 'lab-9', t: 'ЛР 9 · Мониторинг Zabbix', q: 'Что делает Zabbix proxy?', o: ['Собирает данные от имени сервера и снижает нагрузку', 'Хранит только графики', 'Заменяет агент', 'Маршрутизирует пакеты'], a: 0 }
   ];
 
   // Сопоставление каждого вопроса с главой (по порядку QUESTIONS)
@@ -221,6 +330,12 @@
     return a;
   }
 
+  function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
   function normalizeAnswer(str) {
     return String(str).toLowerCase().replace(/ё/g, 'е').replace(/[\s\-.,\/\\()]/g, '').trim();
   }
@@ -229,63 +344,404 @@
     return accepted.some(function (a) { return normalizeAnswer(a) === norm; });
   }
 
-  function pickQuestions(n) {
-    var idxs = shuffle(QUESTIONS.map(function (_, i) { return i; }));
-    return idxs.slice(0, n).map(function (i) {
-      var item = QUESTIONS[i];
-      if (item.type === 'open') {
-        return { type: 'open', q: item.q, a: item.a, ch: CHAPTERS[i][0], t: CHAPTERS[i][1] };
-      }
-      var idx = shuffle(item.o.map(function (_, k) { return k; }));
-      var options = idx.map(function (k) { return item.o[k]; });
-      var answer = idx.indexOf(item.a);
-      return { type: 'choice', q: item.q, options: options, answer: answer, ch: CHAPTERS[i][0], t: CHAPTERS[i][1] };
-    });
+  function topicOf(i) {
+    var item = QUESTIONS[i];
+    if (item.ch) return [item.ch, item.t];
+    return CHAPTERS[i] || ['ch-1', 'Что такое компьютерная сеть'];
   }
+
+  function qType(i) {
+    return QUESTIONS[i].type === 'open' ? 'open' : 'choice';
+  }
+
+  function buildTopics() {
+    var order = [], map = {};
+    QUESTIONS.forEach(function (item, i) {
+      var pair = topicOf(i);
+      var id = pair[0];
+      if (!map[id]) {
+        map[id] = { id: id, title: pair[1], total: 0, open: 0, choice: 0 };
+        order.push(id);
+      }
+      map[id].total++;
+      if (item.type === 'open') map[id].open++;
+      else map[id].choice++;
+    });
+    return { order: order, map: map };
+  }
+
+  var TOPICS = buildTopics();
+
+  function isLab(id) { return id.indexOf('lab-') === 0; }
 
   var root = document.getElementById('quizApp');
   if (!root) return;
 
-  var state = {
-    questions: [],
-    chosen: [] // индекс выбранного варианта или -1
+  var cfg = {
+    topics: TOPICS.order.slice(),
+    count: 5,
+    open: 1,
+    mix: 'random',
+    shuffleOptions: true
   };
 
-  function el(html) {
-    var d = document.createElement('div');
-    d.innerHTML = html.trim();
-    return d.firstChild;
+  var state = {
+    questions: [],
+    chosen: [],
+    mode: 'quick',
+    config: null
+  };
+
+  function clampInt(value, min, max, fallback) {
+    var n = parseInt(value, 10);
+    if (isNaN(n)) n = fallback;
+    if (max < min) max = min;
+    return Math.max(min, Math.min(max, n));
   }
 
-  function renderStart() {
-    root.innerHTML =
-      '<div class="quiz-start">' +
-        '<div class="q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></div>' +
-        '<p>Из банка в ' + QUESTIONS.length + ' вопросов случайно выбираются <b>5 вопросов</b>, варианты ответов тоже перемешиваются. Отвечайте и нажимайте «Проверить».</p>' +
-        '<button class="btn btn-solid" id="quizStartBtn">Начать тест</button>' +
-      '</div>';
-    document.getElementById('quizStartBtn').addEventListener('click', startQuiz);
+  function poolIndices() {
+    return QUESTIONS.map(function (_, i) { return i; }).filter(function (i) {
+      return cfg.topics.indexOf(topicOf(i)[0]) !== -1;
+    });
   }
 
-  function startQuiz() {
-    state.questions = pickQuestions(5);
+  function availability() {
+    var pool = poolIndices();
+    var open = 0;
+    pool.forEach(function (i) { if (QUESTIONS[i].type === 'open') open++; });
+    return { pool: pool, total: pool.length, open: open, choice: pool.length - open };
+  }
+
+  function syncConfig() {
+    var av = availability();
+    cfg.count = clampInt(cfg.count, 1, Math.max(1, av.total), 5);
+    var openMin = Math.max(0, cfg.count - av.choice);
+    var openMax = Math.min(av.open, cfg.count);
+    cfg.open = clampInt(cfg.open, openMin, Math.max(openMin, openMax), openMin);
+
+    var countEl = document.getElementById('quizCount');
+    var openEl = document.getElementById('quizOpen');
+    if (countEl) { countEl.max = Math.max(1, av.total); countEl.value = cfg.count; }
+    if (openEl) { openEl.max = Math.max(0, openMax); openEl.min = openMin; openEl.value = cfg.open; }
+
+    var hint = document.getElementById('quizHint');
+    if (hint) {
+      if (!av.total) {
+        hint.innerHTML = 'Выберите хотя бы одну тему - иначе вопросов для теста нет.';
+      } else {
+        hint.innerHTML = 'Доступно: <b>' + av.total + '</b> вопросов, из них открытых - <b>' + av.open +
+          '</b>. В тесте: <b>' + cfg.count + '</b> вопросов, открытых - <b>' + cfg.open + '</b>.' +
+          (openMin > 0 ? ' Открытых не меньше ' + openMin + ', потому что вопросов с вариантами не хватает.' : '');
+      }
+    }
+    var startBtn = document.getElementById('quizCustomStart');
+    if (startBtn) startBtn.disabled = av.total === 0;
+  }
+
+  function renderTopics() {
+    var wrap = document.getElementById('quizTopics');
+    if (!wrap) return;
+    var groups = [
+      { title: 'Главы курса', lab: false },
+      { title: 'Лабораторные работы', lab: true }
+    ];
+    var html = '';
+    groups.forEach(function (g) {
+      var ids = TOPICS.order.filter(function (id) { return isLab(id) === g.lab; });
+      if (!ids.length) return;
+      html += '<div class="quiz-topic-group"><div class="quiz-topic-group-title">' + g.title + '</div><div class="quiz-topic-list">';
+      ids.forEach(function (id) {
+        var t = TOPICS.map[id];
+        html += '<label class="quiz-topic"><input type="checkbox" name="quiz-topic" data-topic="' + id + '"' +
+          (cfg.topics.indexOf(id) !== -1 ? ' checked' : '') + '>' +
+          '<span class="quiz-topic-name">' + escapeHtml(t.title) + ' <b>' + t.total + '</b></span></label>';
+      });
+      html += '</div></div>';
+    });
+    wrap.innerHTML = html;
+    Array.prototype.forEach.call(wrap.querySelectorAll('input[data-topic]'), function (box) {
+      box.addEventListener('change', function () {
+        var id = box.getAttribute('data-topic');
+        if (box.checked) {
+          if (cfg.topics.indexOf(id) === -1) cfg.topics.push(id);
+        } else {
+          cfg.topics = cfg.topics.filter(function (x) { return x !== id; });
+        }
+        syncConfig();
+      });
+    });
+  }
+
+  function selectBalanced(pool, n) {
+    var groups = {}, keys = [];
+    pool.forEach(function (i) {
+      var k = topicOf(i)[0];
+      if (!groups[k]) { groups[k] = []; keys.push(k); }
+      groups[k].push(i);
+    });
+    keys = shuffle(keys);
+    keys.forEach(function (k) { groups[k] = shuffle(groups[k]); });
+    var out = [];
+    while (out.length < n) {
+      var added = false;
+      for (var k = 0; k < keys.length && out.length < n; k++) {
+        if (groups[keys[k]].length) { out.push(groups[keys[k]].pop()); added = true; }
+      }
+      if (!added) break;
+    }
+    return out;
+  }
+
+  function swapOne(list, used, pool, fromType, toType) {
+    var candidates = pool.filter(function (i) {
+      return !used[i] && qType(i) === toType;
+    });
+    if (!candidates.length) return false;
+    var positions = [];
+    for (var p = 0; p < list.length; p++) {
+      if (qType(list[p]) === fromType) positions.push(p);
+    }
+    positions = shuffle(positions);
+    for (var pi = 0; pi < positions.length; pi++) {
+      var old = list[positions[pi]];
+      var topic = topicOf(old)[0];
+      var same = candidates.filter(function (i) { return topicOf(i)[0] === topic; });
+      var from = same.length ? same : candidates;
+      var pick = from[Math.floor(Math.random() * from.length)];
+      used[old] = false;
+      used[pick] = true;
+      list[positions[pi]] = pick;
+      return true;
+    }
+    return false;
+  }
+
+  function organize(list, mix) {
+    if (mix === 'random') return shuffle(list);
+    var groups = {}, keys = [];
+    list.forEach(function (i) {
+      var k = topicOf(i)[0];
+      if (!groups[k]) { groups[k] = []; keys.push(k); }
+      groups[k].push(i);
+    });
+    keys = shuffle(keys);
+    var out = [];
+    if (mix === 'blocks') {
+      keys.forEach(function (k) { out = out.concat(shuffle(groups[k])); });
+      return out;
+    }
+    keys.forEach(function (k) { groups[k] = shuffle(groups[k]); });
+    var guard = 0;
+    while (out.length < list.length && guard++ < 1000) {
+      var added = false;
+      keys.forEach(function (k) {
+        if (groups[k].length) { out.push(groups[k].pop()); added = true; }
+      });
+      if (!added) break;
+    }
+    return out;
+  }
+
+  function buildSelection(config) {
+    var pool = QUESTIONS.map(function (_, i) { return i; }).filter(function (i) {
+      return config.topics.indexOf(topicOf(i)[0]) !== -1;
+    });
+    var openAvail = 0;
+    pool.forEach(function (i) { if (QUESTIONS[i].type === 'open') openAvail++; });
+    var choiceAvail = pool.length - openAvail;
+    var n = Math.min(config.count, pool.length);
+    var base = config.mix === 'random' ? shuffle(pool).slice(0, n) : selectBalanced(pool, n);
+    var used = {};
+    base.forEach(function (i) { used[i] = true; });
+
+    if (config.open !== null && config.open !== undefined) {
+      var wantOpen = clampInt(config.open, Math.max(0, n - choiceAvail), Math.min(openAvail, n), 0);
+      var current = base.filter(function (i) { return QUESTIONS[i].type === 'open'; }).length;
+      var guard = 0;
+      while (current < wantOpen && guard++ < 500) {
+        if (!swapOne(base, used, pool, 'choice', 'open')) break;
+        current++;
+      }
+      while (current > wantOpen && guard++ < 500) {
+        if (!swapOne(base, used, pool, 'open', 'choice')) break;
+        current--;
+      }
+    }
+    return organize(base, config.mix);
+  }
+
+  function makeQuestion(i) {
+    var item = QUESTIONS[i];
+    var pair = topicOf(i);
+    if (item.type === 'open') {
+      return { type: 'open', q: item.q, a: item.a, ch: pair[0], t: pair[1] };
+    }
+    var order = item.o.map(function (_, k) { return k; });
+    if (!state.config || state.config.shuffleOptions) order = shuffle(order);
+    return {
+      type: 'choice',
+      q: item.q,
+      options: order.map(function (k) { return item.o[k]; }),
+      answer: order.indexOf(item.a),
+      ch: pair[0],
+      t: pair[1]
+    };
+  }
+
+  function prepareQuestions(config) {
+    state.questions = buildSelection(config).map(makeQuestion);
     state.chosen = state.questions.map(function (q) { return q.type === 'open' ? '' : -1; });
+  }
+
+  function renderStart(preferredMode) {
+    var mode = preferredMode || 'quick';
+    var totalOpen = 0;
+    QUESTIONS.forEach(function (q) { if (q.type === 'open') totalOpen++; });
+    var resEl = document.getElementById('quizResult');
+    if (resEl) { resEl.setAttribute('hidden', ''); resEl.innerHTML = ''; }
+
+    root.innerHTML =
+      '<div class="quiz-start quiz-start-wide">' +
+        '<div class="q-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></div>' +
+        '<h3 class="quiz-title">Проверка знаний</h3>' +
+        '<p class="quiz-sub">Банк: <b>' + QUESTIONS.length + '</b> вопросов, из них <b>' + totalOpen + '</b> открытых. Быстрый режим - как раньше, свой - с выбором тем и количества.</p>' +
+        '<div class="quiz-tabs" role="tablist">' +
+          '<button type="button" class="quiz-tab' + (mode === 'quick' ? ' is-active' : '') + '" data-mode="quick">Быстрый тест<small>5 случайных вопросов</small></button>' +
+          '<button type="button" class="quiz-tab' + (mode === 'custom' ? ' is-active' : '') + '" data-mode="custom">Свой тест<small>темы, количество, формат</small></button>' +
+        '</div>' +
+        '<div class="quiz-panel" id="quizQuickPanel"' + (mode === 'custom' ? ' hidden' : '') + '>' +
+          '<p>Случайные <b>5 вопросов</b> из всего банка, варианты ответов перемешиваются. Вопросы могут быть и с вариантами, и открытыми.</p>' +
+          '<button class="btn btn-solid" id="quizStartBtn" type="button">Начать быстрый тест</button>' +
+        '</div>' +
+        '<div class="quiz-panel" id="quizCustomPanel"' + (mode === 'custom' ? '' : ' hidden') + '>' +
+          '<div class="quiz-cfg-head"><span>Темы</span><span class="quiz-cfg-actions"><button type="button" class="quiz-mini" id="quizTopicsAll">Все</button><button type="button" class="quiz-mini" id="quizTopicsNone">Снять</button></span></div>' +
+          '<div class="quiz-topics" id="quizTopics"></div>' +
+          '<div class="quiz-cfg-grid">' +
+            '<label class="quiz-field">Вопросов всего<input type="number" id="quizCount" min="1" step="1" value="5"></label>' +
+            '<label class="quiz-field">Из них открытых<input type="number" id="quizOpen" min="0" step="1" value="1"></label>' +
+          '</div>' +
+          '<div class="quiz-hint" id="quizHint"></div>' +
+          '<div class="quiz-cfg-grid">' +
+            '<label class="quiz-field">Смешивание тем<select id="quizMix">' +
+              '<option value="random">Случайно - все темы вперемешку</option>' +
+              '<option value="balanced">Поровну - по очереди из каждой темы</option>' +
+              '<option value="blocks">Блоками - вопросы идут по темам</option>' +
+            '</select></label>' +
+            '<label class="quiz-check"><input type="checkbox" id="quizShuffleOpts"' + (cfg.shuffleOptions ? ' checked' : '') + '> Перемешивать варианты ответов</label>' +
+          '</div>' +
+          '<div class="quiz-presets"><span>Быстрый набор:</span>' +
+            '<button type="button" class="quiz-mini" data-count="5">5</button>' +
+            '<button type="button" class="quiz-mini" data-count="10">10</button>' +
+            '<button type="button" class="quiz-mini" data-count="20">20</button>' +
+            '<button type="button" class="quiz-mini" data-count="50">50</button>' +
+          '</div>' +
+          '<button class="btn btn-solid" id="quizCustomStart" type="button">Начать свой тест</button>' +
+        '</div>' +
+      '</div>';
+
+    Array.prototype.forEach.call(root.querySelectorAll('.quiz-tab'), function (tab) {
+      tab.addEventListener('click', function () {
+        var m = tab.getAttribute('data-mode');
+        Array.prototype.forEach.call(root.querySelectorAll('.quiz-tab'), function (t) {
+          t.classList.toggle('is-active', t === tab);
+        });
+        document.getElementById('quizQuickPanel').hidden = m !== 'quick';
+        document.getElementById('quizCustomPanel').hidden = m !== 'custom';
+        if (m === 'custom') syncConfig();
+      });
+    });
+
+    document.getElementById('quizStartBtn').addEventListener('click', startQuick);
+
+    var countEl = document.getElementById('quizCount');
+    var openEl = document.getElementById('quizOpen');
+    if (countEl) {
+      countEl.addEventListener('change', function () { cfg.count = countEl.value; syncConfig(); });
+    }
+    if (openEl) {
+      openEl.addEventListener('change', function () { cfg.open = openEl.value; syncConfig(); });
+    }
+    var mixEl = document.getElementById('quizMix');
+    if (mixEl) {
+      mixEl.value = cfg.mix;
+      mixEl.addEventListener('change', function () { cfg.mix = mixEl.value; });
+    }
+    var shufEl = document.getElementById('quizShuffleOpts');
+    if (shufEl) {
+      shufEl.addEventListener('change', function () { cfg.shuffleOptions = shufEl.checked; });
+    }
+    document.getElementById('quizTopicsAll').addEventListener('click', function () {
+      cfg.topics = TOPICS.order.slice();
+      renderTopics();
+      syncConfig();
+    });
+    document.getElementById('quizTopicsNone').addEventListener('click', function () {
+      cfg.topics = [];
+      renderTopics();
+      syncConfig();
+    });
+    Array.prototype.forEach.call(root.querySelectorAll('.quiz-presets .quiz-mini'), function (btn) {
+      btn.addEventListener('click', function () {
+        cfg.count = parseInt(btn.getAttribute('data-count'), 10);
+        syncConfig();
+      });
+    });
+    document.getElementById('quizCustomStart').addEventListener('click', startCustom);
+
+    renderTopics();
+    syncConfig();
+  }
+
+  function startQuick() {
+    state.mode = 'quick';
+    state.config = {
+      topics: TOPICS.order.slice(),
+      count: 5,
+      open: null,
+      mix: 'random',
+      shuffleOptions: true
+    };
+    prepareQuestions(state.config);
     renderQuestions();
   }
 
+  function startCustom() {
+    syncConfig();
+    var av = availability();
+    if (!av.total) return;
+    state.mode = 'custom';
+    state.config = {
+      topics: cfg.topics.slice(),
+      count: cfg.count,
+      open: cfg.open,
+      mix: cfg.mix,
+      shuffleOptions: cfg.shuffleOptions
+    };
+    prepareQuestions(state.config);
+    renderQuestions();
+  }
+
+  function restartCurrent() {
+    prepareQuestions(state.config);
+    renderQuestions();
+    var top = document.getElementById('ch-17');
+    if (top && top.scrollIntoView) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
   function renderQuestions() {
-    var html = '<div class="quiz-progress"><span>Вопросы: 5 из ' + QUESTIONS.length + ' · отмечено <b id="quizPicked">0</b> из 5</span><div class="qp-bar"><div class="qp-fill" id="quizFill"></div></div></div>';
+    var n = state.questions.length;
+    var html = '<div class="quiz-progress"><span>Вопросов: ' + n + ' · отмечено <b id="quizPicked">0</b> из ' + n + '</span><div class="qp-bar"><div class="qp-fill" id="quizFill"></div></div></div>';
     state.questions.forEach(function (q, qi) {
       html += '<div class="quiz-question" data-q="' + qi + '">' +
-        '<div class="quiz-qnum">Вопрос ' + (qi + 1) + ' из 5</div>' +
-        '<div class="quiz-qtext">' + q.q + '</div>';
+        '<div class="quiz-qnum">Вопрос ' + (qi + 1) + ' из ' + n + '</div>' +
+        '<div class="quiz-qtext">' + escapeHtml(q.q) + '</div>';
       if (q.type === 'open') {
-        html += '<input class="quiz-open-input" data-q="' + qi + '" type="text" placeholder="Введите ответ..." autocomplete="off">';
+        html += '<input class="quiz-open-input" data-q="' + qi + '" name="quiz-answer" type="text" placeholder="Введите ответ..." autocomplete="off">';
       } else {
         html += '<div class="quiz-options">' +
           q.options.map(function (opt, oi) {
             return '<button class="quiz-opt" data-q="' + qi + '" data-o="' + oi + '" type="button">' +
-              '<span class="qo-letter">' + LETTERS[oi] + '</span><span>' + opt + '</span></button>';
+              '<span class="qo-letter">' + LETTERS[oi] + '</span><span>' + escapeHtml(opt) + '</span></button>';
           }).join('') +
           '</div>';
       }
@@ -293,6 +749,7 @@
     });
     html += '<div class="quiz-actions">' +
       '<button class="btn btn-solid" id="quizSubmit" type="button">Проверить ответы</button>' +
+      '<button class="quiz-btn-quiet" id="quizBack" type="button">Изменить настройки</button>' +
       '<span class="quiz-feedback" id="quizFeedback"></span>' +
       '</div>';
     root.innerHTML = html;
@@ -312,6 +769,11 @@
       });
     });
     document.getElementById('quizSubmit').addEventListener('click', submitQuiz);
+    document.getElementById('quizBack').addEventListener('click', function () {
+      renderStart(state.mode);
+      var top = document.getElementById('ch-17');
+      if (top && top.scrollIntoView) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
     updateProgress();
   }
 
@@ -367,46 +829,63 @@
     if (anchor && anchor.scrollIntoView) anchor.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
+  function topicLinkLabel(q) {
+    if (isLab(q.ch)) return q.t;
+    return 'Глава ' + q.ch.slice(3) + ' · ' + q.t;
+  }
+
   function renderResult(score) {
-    var pct = Math.round(score / state.questions.length * 100);
+    var n = state.questions.length;
+    var pct = Math.round(score / n * 100);
     var verdict, cls;
-    if (score === 5) { verdict = 'Отлично! Все ответы верны.'; cls = 'good'; }
-    else if (score >= 4) { verdict = 'Хорошо. Пробегитесь по главам, где ошиблись, и повторите.'; cls = 'good'; }
-    else if (score >= 3) { verdict = 'Неплохо, но есть пробелы. Вернитесь к темам, где ошиблись.'; cls = 'mid'; }
+    if (pct >= 90) { verdict = 'Отлично! Почти всё верно.'; cls = 'good'; }
+    else if (pct >= 70) { verdict = 'Хорошо. Пробегитесь по темам, где ошиблись, и повторите.'; cls = 'good'; }
+    else if (pct >= 50) { verdict = 'Неплохо, но есть пробелы. Вернитесь к темам, где ошиблись.'; cls = 'mid'; }
     else { verdict = 'Стоит повторить материал. Откройте главы по темам ошибок и пройдите тест ещё раз.'; cls = 'bad'; }
 
     var review = state.questions.map(function (q, qi) {
       var ok;
       if (q.type === 'open') ok = checkOpenAnswer(state.chosen[qi], q.a);
       else ok = state.chosen[qi] === q.answer;
-      var answerText = q.type === 'open' ? '<br><em>Ответ: ' + q.a.join(' или ') + '</em>' : '';
+      var answerText = q.type === 'open' ? '<br><em>Ответ: ' + escapeHtml(q.a.join(' или ')) + '</em>' : '';
       return '<div class="quiz-review-item">' +
         '<span class="qr-mark ' + (ok ? 'ok' : 'bad') + '">' + (ok ? '✓' : '✕') + '</span>' +
-        '<span class="qr-text">' + q.q + answerText + '<br><a href="#' + q.ch + '">Глава ' + q.ch.slice(3) + ' · ' + q.t + '</a></span>' +
+        '<span class="qr-text">' + escapeHtml(q.q) + answerText + '<br><a href="#' + q.ch + '">' + topicLinkLabel(q) + '</a></span>' +
         '</div>';
     }).join('');
+
+    var modeInfo = state.mode === 'custom'
+      ? 'Свой тест: ' + state.questions.length + ' вопросов из выбранных тем'
+      : 'Быстрый тест: 5 случайных вопросов из всего банка';
+    var retryLabel = state.mode === 'custom' ? 'Пройти ещё раз (те же настройки)' : 'Пройти ещё раз (новые 5 вопросов)';
 
     var html =
       '<div class="quiz-score-wrap">' +
         '<div class="quiz-score-ring" style="--pct:' + pct + '"><span>' + pct + '%</span></div>' +
-        '<div class="quiz-score-text"><b>' + score + ' из ' + state.questions.length + ' верно</b><span>варианты и порядок вопросов меняются при каждом запуске</span></div>' +
+        '<div class="quiz-score-text"><b>' + score + ' из ' + n + ' верно</b><span>' + modeInfo + '</span></div>' +
       '</div>' +
       '<div class="quiz-verdict ' + cls + '">' + verdict + '</div>' +
-      '<div class="quiz-review"><h4>Разбор и ссылки на главы</h4>' + review + '</div>' +
-      '<div class="quiz-actions"><button class="btn btn-solid" id="quizRetry" type="button">Пройти ещё раз (новые 5 вопросов)</button></div>';
+      '<div class="quiz-review"><h4>Разбор и ссылки на темы</h4>' + review + '</div>' +
+      '<div class="quiz-actions">' +
+        '<button class="btn btn-solid" id="quizRetry" type="button">' + retryLabel + '</button>' +
+        '<button class="quiz-btn-quiet" id="quizSettings" type="button">Изменить настройки</button>' +
+      '</div>';
 
     var res = document.getElementById('quizResult');
     res.innerHTML = html;
     res.removeAttribute('hidden');
     document.getElementById('quizRetry').addEventListener('click', function () {
-      var resEl = document.getElementById('quizResult');
-      resEl.setAttribute('hidden', '');
-      resEl.innerHTML = '';
-      startQuiz();
+      res.setAttribute('hidden', '');
+      res.innerHTML = '';
+      restartCurrent();
+    });
+    document.getElementById('quizSettings').addEventListener('click', function () {
+      res.setAttribute('hidden', '');
+      res.innerHTML = '';
+      renderStart(state.mode);
       var top = document.getElementById('ch-17');
       if (top && top.scrollIntoView) top.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    // скрыть кнопку проверки
     var sub = document.getElementById('quizSubmit');
     if (sub) sub.style.display = 'none';
   }
