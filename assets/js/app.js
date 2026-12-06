@@ -213,7 +213,7 @@
     return svg;
   }
 
-  // Один значок статуса: галочка (изучено) или повторение (повторить) — на одном месте
+  // Один значок статуса: галочка (изучено) или повторение (повторить) - на одном месте
   function setStatusIcon(icon, type) {
     icon.setAttribute('stroke-linejoin', 'round');
     while (icon.firstChild) icon.removeChild(icon.firstChild);
